@@ -73,6 +73,7 @@
   --max: 1680px;
   --sp: clamp(3rem, 6.5vw, 6.5rem);
   --header-h: 80px;
+  --logo-dia: 46px;
   --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
 }
 
@@ -315,23 +316,25 @@ em { font-style: italic; font-variation-settings: "opsz" 120, "WONK" 1; }
 }
 .burger { display: none; }
 
-/* logo lockup — VishwaKart, then the two supporting marks */
-.lockup { display: flex; align-items: center; gap: 0.85rem; flex-shrink: 0; }
+/* Logo lockup — VishwaKart, then the two supporting marks.
+
+   --logo-dia is the diameter every circle should optically read at, and it is
+   the only number to change. The two badges are full-bleed circles, so their
+   box is the diameter. The MIT ADT artwork is a rectangle whose seal fills 198
+   of its 200px height, so its height is scaled by 200/198 to land that seal on
+   the same diameter. */
+.lockup { --logo-dia: 46px; display: flex; align-items: center; gap: 0.9rem; flex-shrink: 0; }
 .lockup img { object-fit: contain; }
-.lockup__mark { width: 50px; height: 50px; }
-.lockup__rule { width: 1px; height: 34px; background: var(--rule); flex-shrink: 0; }
-.lockup__partners { display: flex; align-items: center; gap: 0.85rem; }
+.lockup__mark,
+.lockup__crpf { width: var(--logo-dia); height: var(--logo-dia); }
+.lockup__mit { height: calc(var(--logo-dia) * 200 / 198); width: auto; }
+.lockup__rule { width: 1px; height: calc(var(--logo-dia) * 0.72); background: var(--rule); flex-shrink: 0; }
+.lockup__partners { display: flex; align-items: center; gap: 0.9rem; }
 .lockup__partners img { opacity: 0.92; transition: opacity 0.2s var(--ease); }
 .lockup:hover .lockup__partners img { opacity: 1; }
-.lockup__crpf { width: 40px; height: 40px; }
-.lockup__mit { height: 34px; width: auto; }
 
-/* footer runs the same lockup larger, with the relationship spelled out */
-.footer__lockup { display: flex; align-items: center; gap: 1rem; margin-top: 1.5rem; }
-.footer__lockup .lockup__mark { width: 52px; height: 52px; }
-.footer__lockup .lockup__crpf { width: 40px; height: 40px; }
-.footer__lockup .lockup__mit { height: 32px; }
-.footer__lockup .lockup__rule { height: 34px; }
+/* footer runs the same lockup, one size down */
+.footer__lockup { --logo-dia: 44px; display: flex; align-items: center; gap: 1rem; margin-top: 1.5rem; }
 
 /* institute switcher */
 .inst { position: relative; }
@@ -846,7 +849,7 @@ em { font-style: italic; font-variation-settings: "opsz" 120, "WONK" 1; }
   .nav { display: none; }
   .burger { display: inline-flex; }
   .lockup__rule, .lockup__partners { display: none; }
-  .lockup__mark { width: 42px; height: 42px; }
+  .lockup { --logo-dia: 42px; }
   .footer__top { grid-template-columns: 1fr 1fr; }
   .utility__inner ul li:not(:first-child) { display: none; }
   .utility__inner ul li { white-space: nowrap; }
