@@ -1,0 +1,310 @@
+{
+  "_note": "Every photo slot on the site. 'search' is the term to use on Unsplash/Pexels or the brief for a campus photographer. Replace the file at assets/img/photos/<file> keeping the exact name and aspect ratio, and the site updates with no code change.",
+  "sizes": {
+    "portrait": [
+      800,
+      1000
+    ],
+    "landscape": [
+      900,
+      600
+    ],
+    "square": [
+      700,
+      700
+    ],
+    "wide": [
+      1200,
+      800
+    ]
+  },
+  "slots": [
+    {
+      "file": "maker-01.jpg",
+      "size": "portrait",
+      "search": "potter throwing a bowl on the wheel",
+      "alt": "Potter throwing a bowl on the wheel",
+      "source": "unsplash:1493106641515-6b5631de4bb9"
+    },
+    {
+      "file": "maker-02.jpg",
+      "size": "portrait",
+      "search": "fabricator welding in the workshop",
+      "alt": "Fabricator welding in the workshop",
+      "source": "unsplash:1504328345606-18bbc8c9d7d1"
+    },
+    {
+      "file": "maker-03.jpg",
+      "size": "portrait",
+      "search": "product designer drafting at a bench",
+      "alt": "Product designer drafting at a bench",
+      "source": "unsplash:1581092160562-40aa08e78837"
+    },
+    {
+      "file": "maker-04.jpg",
+      "size": "portrait",
+      "search": "jeweller wearing her own work",
+      "alt": "Jeweller wearing her own work",
+      "source": "unsplash:1611652022419-a9419f74343d"
+    },
+    {
+      "file": "maker-05.jpg",
+      "size": "portrait",
+      "search": "electronics maker wiring an enclosure",
+      "alt": "Electronics maker wiring an enclosure",
+      "source": "unsplash:1621905251189-08b45d6a269e"
+    },
+    {
+      "file": "maker-06.jpg",
+      "size": "portrait",
+      "search": "maker minding a stall counter",
+      "alt": "Maker minding a stall counter",
+      "source": "unsplash:1556740738-b6a63e27c4df"
+    },
+    {
+      "file": "inst-design.jpg",
+      "size": "landscape",
+      "search": "design studio, students at a shared table",
+      "alt": "Design studio, students at a shared table",
+      "source": "unsplash:1523240795612-9a054b0db644"
+    },
+    {
+      "file": "inst-engineering.jpg",
+      "size": "landscape",
+      "search": "engineering robotics lab",
+      "alt": "Engineering robotics lab",
+      "source": "unsplash:1581091226825-a6a2a5aee158"
+    },
+    {
+      "file": "inst-computing.jpg",
+      "size": "landscape",
+      "search": "computing lab, students at screens",
+      "alt": "Computing lab, students at screens",
+      "source": "unsplash:1522202176988-66273c2fd55f"
+    },
+    {
+      "file": "inst-management.jpg",
+      "size": "landscape",
+      "search": "library corridor",
+      "alt": "Library corridor",
+      "source": "unsplash:1427504494785-3a9ca7044f45"
+    },
+    {
+      "file": "inst-finearts.jpg",
+      "size": "landscape",
+      "search": "fine arts workshop tool wall",
+      "alt": "Fine arts workshop tool wall",
+      "source": "unsplash:1530124566582-a618bc2615dc"
+    },
+    {
+      "file": "inst-film.jpg",
+      "size": "landscape",
+      "search": "film and theatre archive stacks",
+      "alt": "Film and theatre archive stacks",
+      "source": "unsplash:1441986300917-64674bd600d8"
+    },
+    {
+      "file": "inst-architecture.jpg",
+      "size": "landscape",
+      "search": "architecture library stair",
+      "alt": "Architecture library stair",
+      "source": "unsplash:1524995997946-a1c2e315a42f"
+    },
+    {
+      "file": "inst-foodtech.jpg",
+      "size": "landscape",
+      "search": "pilot kitchen bench",
+      "alt": "Pilot kitchen bench",
+      "source": "unsplash:1587248720327-8eb72564be1e"
+    },
+    {
+      "file": "inst-manet.jpg",
+      "size": "landscape",
+      "search": "open quarterdeck at dusk",
+      "alt": "Open quarterdeck at dusk",
+      "source": "unsplash:1541339907198-e08756dedf3f"
+    },
+    {
+      "file": "cat-bakes.jpg",
+      "size": "square",
+      "search": "bakes and tiffin",
+      "alt": "Bakes and tiffin",
+      "source": "unsplash:1551024601-bec78aea704b"
+    },
+    {
+      "file": "cat-ceramics.jpg",
+      "size": "square",
+      "search": "ceramics",
+      "alt": "Ceramics",
+      "source": "unsplash:1610701596007-11502861dcfa"
+    },
+    {
+      "file": "cat-prints.jpg",
+      "size": "square",
+      "search": "prints and art",
+      "alt": "Prints and art",
+      "source": "unsplash:1513364776144-60967b0f800f"
+    },
+    {
+      "file": "cat-apparel.jpg",
+      "size": "square",
+      "search": "apparel and thrift",
+      "alt": "Apparel and thrift",
+      "source": "unsplash:1489987707025-afc232f7ea0f"
+    },
+    {
+      "file": "cat-innovation.jpg",
+      "size": "square",
+      "search": "student innovations",
+      "alt": "Student innovations",
+      "source": "unsplash:1452860606245-08befc0ff44b"
+    },
+    {
+      "file": "cat-plants.jpg",
+      "size": "square",
+      "search": "plants",
+      "alt": "Plants",
+      "source": "unsplash:1416879595882-3373a0480b5b"
+    },
+    {
+      "file": "cat-stationery.jpg",
+      "size": "square",
+      "search": "stationery",
+      "alt": "Stationery",
+      "source": "unsplash:1455390582262-044cdead277a"
+    },
+    {
+      "file": "cat-jewellery.jpg",
+      "size": "square",
+      "search": "jewellery",
+      "alt": "Jewellery",
+      "source": "unsplash:1515562141207-7a88fb7ce338"
+    },
+    {
+      "file": "prod-brownies.jpg",
+      "size": "portrait",
+      "search": "salted brownie slab",
+      "alt": "Salted brownie slab",
+      "source": "unsplash:1606313564200-e75d5e30476c"
+    },
+    {
+      "file": "prod-truffles.jpg",
+      "size": "portrait",
+      "search": "chocolate truffle box",
+      "alt": "Chocolate truffle box",
+      "source": "unsplash:1481391319762-47dff72954d9"
+    },
+    {
+      "file": "prod-sourdough.jpg",
+      "size": "portrait",
+      "search": "weekly sourdough loaf",
+      "alt": "Weekly sourdough loaf",
+      "source": "unsplash:1509440159596-0249088772ff"
+    },
+    {
+      "file": "prod-cookies.jpg",
+      "size": "portrait",
+      "search": "cookie tin, a dozen",
+      "alt": "Cookie tin, a dozen",
+      "source": "unsplash:1558961363-fa8fdf82db35"
+    },
+    {
+      "file": "prod-succulent.jpg",
+      "size": "portrait",
+      "search": "desert rose in a mint pot",
+      "alt": "Desert rose in a mint pot",
+      "source": "unsplash:1485955900006-10f4d324d411"
+    },
+    {
+      "file": "prod-cacti.jpg",
+      "size": "portrait",
+      "search": "cactus trio in terracotta",
+      "alt": "Cactus trio in terracotta",
+      "source": "unsplash:1459156212016-c812468e2115"
+    },
+    {
+      "file": "prod-bracelet.jpg",
+      "size": "portrait",
+      "search": "gold chain bracelet",
+      "alt": "Gold chain bracelet",
+      "source": "unsplash:1602173574767-37ac01994b2a"
+    },
+    {
+      "file": "prod-ring.jpg",
+      "size": "portrait",
+      "search": "stone-set ring",
+      "alt": "Stone-set ring",
+      "source": "unsplash:1603561591411-07134e71a2a9"
+    },
+    {
+      "file": "prod-notebook.jpg",
+      "size": "portrait",
+      "search": "bound notebook and pen",
+      "alt": "Bound notebook and pen",
+      "source": "unsplash:1517842645767-c639042777db"
+    },
+    {
+      "file": "prod-overcoat.jpg",
+      "size": "portrait",
+      "search": "upcycled black overcoat",
+      "alt": "Upcycled black overcoat",
+      "source": "unsplash:1529720317453-c8da503f2051"
+    },
+    {
+      "file": "prod-tray.jpg",
+      "size": "portrait",
+      "search": "flat-pack birch desk tray",
+      "alt": "Flat-pack birch desk tray",
+      "source": "unsplash:1595246140625-573b715d11dc"
+    },
+    {
+      "file": "prod-bundle.jpg",
+      "size": "portrait",
+      "search": "thrift rail, mixed bundle",
+      "alt": "Thrift rail, mixed bundle",
+      "source": "unsplash:1555529669-e69e7aa0ba9a"
+    },
+    {
+      "file": "souv-tee.jpg",
+      "size": "square",
+      "search": "campus tee",
+      "alt": "Campus tee",
+      "source": "unsplash:1521572163474-6864f9cf17ab"
+    },
+    {
+      "file": "souv-sweat.jpg",
+      "size": "square",
+      "search": "campus sweatshirt",
+      "alt": "Campus sweatshirt",
+      "source": "unsplash:1556905055-8f358a7a47b2"
+    },
+    {
+      "file": "souv-kit.jpg",
+      "size": "square",
+      "search": "campus kit, three piece",
+      "alt": "Campus kit, three piece",
+      "source": "unsplash:1544441893-675973e31985"
+    },
+    {
+      "file": "souv-pack.jpg",
+      "size": "square",
+      "search": "campus daypack",
+      "alt": "Campus daypack",
+      "source": "unsplash:1553062407-98eeb64c6a62"
+    },
+    {
+      "file": "panel-clearout.jpg",
+      "size": "wide",
+      "search": "final-year clear-out rail",
+      "alt": "Final-year clear-out rail",
+      "source": "unsplash:1445205170230-053b83016050"
+    },
+    {
+      "file": "panel-pickup.jpg",
+      "size": "wide",
+      "search": "collecting an order on campus",
+      "alt": "Collecting an order on campus",
+      "source": "unsplash:1534452203293-494d7ddbf7e0"
+    }
+  ]
+}

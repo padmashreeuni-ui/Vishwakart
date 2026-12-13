@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VishwaKart — campus entrepreneurship store at MIT ADT University</title>
+<meta name="description" content="VishwaKart is the campus entrepreneurship store and souvenir shop at MIT ADT University. Students, research scholars, faculty and staff sell what they make, from nine institute stall zones.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="assets/img/mark.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<svg style="display:none" aria-hidden="true">
+  <symbol id="i-heart" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M9 15S3 11.4 3 7.4A3.5 3.5 0 0 1 9 5.2a3.5 3.5 0 0 1 6 2.2c0 4-6 7.6-6 7.6Z" stroke-linejoin="round"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 10 7" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M1 1.2 5 5.2l4-4"/></symbol>
+  <symbol id="i-left" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M6 1 1 6l5 5M1 6h14"/></symbol>
+  <symbol id="i-right" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.3"><path d="m10 1 5 5-5 5M15 6H1"/></symbol>
+  <symbol id="i-check" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m1.5 6.2 2.8 2.8L10.5 3"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M7 12.8s4.3-4 4.3-7A4.3 4.3 0 0 0 2.7 5.8c0 3 4.3 7 4.3 7Z" stroke-linejoin="round"/><circle cx="7" cy="5.7" r="1.5"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2 5h14M2 9h14M2 13h14"/></symbol>
+</svg>
+
+<div class="utility">
+  <div class="wrap utility__inner">
+    <ul>
+      <li>MIT ADT University · Rajbaug, Loni Kalbhor</li>
+      <li>Collect on campus, no delivery fee</li>
+      <li>Every maker verified by university ID</li>
+    </ul>
+    <ul>
+      <li><a href="sell.html">Open a stall</a></li>
+      <li><a href="index.html#faq">Help</a></li>
+      <li>INR ₹</li>
+    </ul>
+  </div>
+</div>
+
+<header class="header">
+  <div class="wrap header__inner">
+    <a class="wordmark" href="index.html" aria-label="VishwaKart home">VishwaKart<i aria-hidden="true"></i></a>
+
+    <nav class="nav" aria-label="Primary">
+      <a href="catalog.html">Shop</a>
+      <a href="catalog.html#institutes">Institutes</a>
+      <a href="catalog.html#makers">Makers</a>
+      <a href="souvenirs.html">Souvenirs</a>
+      <a href="sell.html">Sell</a>
+    </nav>
+
+    <div class="header__tools">
+      <div class="inst">
+        <button class="inst__btn" data-inst-btn aria-expanded="false" aria-haspopup="true">
+          <span data-inst-label>All institutes</span>
+          <svg width="9" height="6" aria-hidden="true"><use href="#i-chev"/></svg>
+        </button>
+        <div class="inst__panel" data-inst-panel role="dialog" aria-label="Choose an institute">
+          <p class="label">Shop one institute</p>
+          <div class="inst__grid">
+            <button class="inst__opt" data-inst-opt="All institutes" aria-pressed="true"><b>All institutes</b><span>218</span></button>
+            <button class="inst__opt" data-inst-opt="Institute of Design" aria-pressed="false"><b>Institute of Design</b><span>47</span></button>
+            <button class="inst__opt" data-inst-opt="School of Engineering" aria-pressed="false"><b>School of Engineering</b><span>38</span></button>
+            <button class="inst__opt" data-inst-opt="School of Computing" aria-pressed="false"><b>School of Computing</b><span>29</span></button>
+            <button class="inst__opt" data-inst-opt="College of Management" aria-pressed="false"><b>College of Management</b><span>24</span></button>
+            <button class="inst__opt" data-inst-opt="School of Fine Arts" aria-pressed="false"><b>School of Fine Arts</b><span>22</span></button>
+            <button class="inst__opt" data-inst-opt="School of Film and Theatre" aria-pressed="false"><b>School of Film &amp; Theatre</b><span>18</span></button>
+            <button class="inst__opt" data-inst-opt="School of Architecture" aria-pressed="false"><b>School of Architecture</b><span>16</span></button>
+            <button class="inst__opt" data-inst-opt="School of Food Technology" aria-pressed="false"><b>School of Food Technology</b><span>14</span></button>
+            <button class="inst__opt" data-inst-opt="MANET" aria-pressed="false"><b>MANET</b><span>10</span></button>
+          </div>
+        </div>
+      </div>
+      <a class="tool tool--hide" href="#search">Search</a>
+      <a class="tool tool--hide" href="#saved">Saved (<span data-wish-count>0</span>)</a>
+      <a class="tool" href="#bag">Bag (<span data-bag-count>2</span>)</a>
+      <button class="tool burger" aria-label="Menu"><svg width="18" height="18" aria-hidden="true"><use href="#i-menu"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow">MIT ADT University · Campus entrepreneurship store &amp; souvenir shop</span>
+    <h1 class="mega">Made by someone<br>you <em>know</em>.</h1>
+    <div class="hero__actions">
+      <a class="btn btn--solid btn--lg" href="catalog.html">Shop the store</a>
+      <a class="btn btn--lg" href="sell.html">Open a stall</a>
+    </div>
+    <p class="hero__note"><i class="live-dot" aria-hidden="true"></i> 218 makers · 7 institutes open right now</p>
+  </div>
+</section>
+
+<section class="bleed" style="padding-inline:2px">
+  <div class="rail rail--makers" data-rail>
+      <a class="maker" href="catalog.html#makers">
+        <div class="maker__media">
+          <span class="maker__place">Fine Arts</span>
+          <img src="assets/img/photos/maker-01.jpg" alt="Aarohi Kulkarni, ceramicist" loading="lazy" width="800" height="1000">
+        </div>
+        <div class="maker__foot">
+          <span class="maker__name">Aarohi Kulkarni</span>
+          <span class="maker__role">Ceramicist</span>
+        </div>
+      </a>
+      <a class="maker" href="catalog.html#makers">
+        <div class="maker__media">
+          <span class="maker__place">Engineering</span>
+          <img src="assets/img/photos/maker-02.jpg" alt="Rohan Pawar, fabricator" loading="lazy" width="800" height="1000">
+        </div>
+        <div class="maker__foot">
+          <span class="maker__name">Rohan Pawar</span>
+          <span class="maker__role">Fabricator</span>
+        </div>
+      </a>
+      <a class="maker" href="catalog.html#makers">
+        <div class="maker__media">
+          <span class="maker__place">Design</span>
+          <img src="assets/img/photos/maker-03.jpg" alt="Arjun Mehta, product designer" loading="lazy" width="800" height="1000">
+        </div>
+        <div class="maker__foot">
+          <span class="maker__name">Arjun Mehta</span>
+          <span class="maker__role">Product designer</span>
+        </div>
+      </a>
+      <a class="maker" href="catalog.html#makers">
+        <div class="maker__media">
+          <span class="maker__place">Fine Arts</span>
+          <img src="assets/img/photos/maker-04.jpg" alt="Sanya Iyer, jeweller" loading="lazy" width="800" height="1000">
+        </div>
+        <div class="maker__foot">
+          <span class="maker__name">Sanya Iyer</span>
+          <span class="maker__role">Jeweller</span>
+        </div>
+      </a>
+      <a class="maker" href="catalog.html#makers">
+        <div class="maker__media">
+          <span class="maker__place">Computing</span>
+          <img src="assets/img/photos/maker-05.jpg" alt="Kabir Rane, electronics" loading="lazy" width="800" height="1000">
+        </div>
+        <div class="maker__foot">
+          <span class="maker__name">Kabir Rane</span>
+          <span class="maker__role">Electronics</span>
+        </div>
+      </a>
+  </div>
+  <div class="wrap" style="display:flex;justify-content:space-between;gap:1rem;padding-top:.7rem">
+    <span class="label label--muted">Makers this week</span>
+    <a class="arrow-link" href="catalog.html#makers">All 218 makers <span>→</span></a>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__track">
+    <span>Students</span><span>Teaching faculty</span><span>Research scholars</span><span>Non-teaching staff</span><span>Nine institutes</span><span>One storefront</span>
+  </div>
+</div>
+
+<section class="section">
+  <div class="wrap">
+    <p class="statement statement-wide">VishwaKart turns what this campus makes into something it can sell. Students, research scholars, faculty and staff run their own stalls — nine institutes, one storefront, every maker a few minutes' walk from wherever you are standing.</p>
+  </div>
+</section>
+
+<section class="section--tight" id="institutes">
+  <div class="wrap">
+    <div class="block-head">
+      <div class="block-head__left"><span class="label">Shop by institute</span></div>
+      <a class="arrow-link" href="catalog.html#institutes">Browse all nine <span>→</span></a>
+    </div>
+    <div class="institutes reveal">
+      <a class="institute" href="catalog.html">
+        <div class="institute__media"><img src="assets/img/photos/inst-design.jpg" alt="Institute of Design" loading="lazy" width="900" height="600"></div>
+        <div>
+          <div class="institute__row">
+            <span class="institute__name">Institute of Design</span>
+            <span class="institute__n">47</span>
+          </div>
+          <p class="institute__meta"><b>Open now</b> · Studio block courtyard</p>
+        </div>
+      </a>
+      <a class="institute" href="catalog.html">
+        <div class="institute__media"><img src="assets/img/photos/inst-engineering.jpg" alt="School of Engineering" loading="lazy" width="900" height="600"></div>
+        <div>
+          <div class="institute__row">
+            <span class="institute__name">School of Engineering</span>
+            <span class="institute__n">38</span>
+          </div>
+          <p class="institute__meta"><b>Open now</b> · Main foyer</p>
+        </div>
+      </a>
+      <a class="institute" href="catalog.html">
+        <div class="institute__media"><img src="assets/img/photos/inst-computing.jpg" alt="School of Computing" loading="lazy" width="900" height="600"></div>
+        <div>
+          <div class="institute__row">
+            <span class="institute__name">School of Computing</span>
+            <span class="institute__n">29</span>
+          </div>
+          <p class="institute__meta"><b>Open now</b> · Lab corridor</p>
+        </div>
+      </a>
+      <a class="institute" href="catalog.html">
+        <div class="institute__media"><img src="assets/img/photos/inst-management.jpg" alt="College of Management" loading="lazy" width="900" height="600"></div>
+        <div>
+          <div class="institute__row">
+            <span class="institute__name">College of Management</span>
+            <span class="institute__n">24</span>
+          </div>
+          <p class="institute__meta">Opens 4pm · Atrium</p>
+        </div>
+      </a>
+      <a class="institute" href="catalog.html">
+        <div class="institute__media"><img src="assets/img/photos/inst-finearts.jpg" alt="School of Fine Arts" loading="lazy" width="900" height="600"></div>
+        <div>
+          <div class="institute__row">
+            <span class="institute__name">School of Fine Arts</span>
+            <span class="institute__n">22</span>
+          </div>
+          <p class="institute__meta"><b>Open now</b> · Workshop lawn</p>
+        </div>
+      </a>
+      <a class="institute" href="catalog.html">
+        <div class="institute__media"><img src="assets/img/photos/inst-film.jpg" alt="School of Film and Theatre" loading="lazy" width="900" height="600"></div>
+        <div>
+          <div class="institute__row">
+            <span class="institute__name">School of Film &amp; Theatre</span>
+            <span class="institute__n">18</span>
+          </div>
+          <p class="institute__meta"><b>Open now</b> · Black box lobby</p>
+        </div>
+      </a>
+      <a class="institute" href="catalog.html">
+        <div class="institute__media"><img src="assets/img/photos/inst-architecture.jpg" alt="School of Architecture" loading="lazy" width="900" height="600"></div>
+        <div>
+          <div class="institute__row">
+            <span class="institute__name">School of Architecture</span>
+            <span class="institute__n">16</span>
+          </div>
+          <p class="institute__meta">Opens 4pm · Model-making hall</p>
+        </div>
+      </a>
+      <a class="institute" href="catalog.html">
+        <div class="institute__media"><img src="assets/img/photos/inst-foodtech.jpg" alt="School of Food Technology" loading="lazy" width="900" height="600"></div>
+        <div>
+          <div class="institute__row">
+            <span class="institute__name">School of Food Technology</span>
+            <span class="institute__n">14</span>
+          </div>
+          <p class="institute__meta"><b>Open now</b> · Pilot kitchen</p>
+        </div>
+      </a>
+      <a class="institute" href="catalog.html">
+        <div class="institute__media"><img src="assets/img/photos/inst-manet.jpg" alt="MANET" loading="lazy" width="900" height="600"></div>
+        <div>
+          <div class="institute__row">
+            <span class="institute__name">MANET</span>
+            <span class="institute__n">10</span>
+          </div>
+          <p class="institute__meta">Opens 4pm · Quarterdeck</p>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="section" data-rail-group>
+  <div class="wrap">
+    <div class="block-head">
+      <div class="block-head__left">
+        <span class="label">Categories</span>
+        <div class="tabs" role="tablist" data-tabs="#cat-rail">
+          <button class="tab" role="tab" aria-selected="true" data-tab="all">All</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="make">Handmade</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="build">Built</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="eat">Food</button>
+        </div>
+      </div>
+      <div class="rail-nav">
+        <button class="icon-btn" data-rail-prev aria-label="Previous"><svg width="15" height="11"><use href="#i-left"/></svg></button>
+        <button class="icon-btn" data-rail-next aria-label="Next"><svg width="15" height="11"><use href="#i-right"/></svg></button>
+      </div>
+    </div>
+    <div class="rail rail--cats" data-rail id="cat-rail">
+      <a class="cat" href="catalog.html" data-cat="eat">
+        <div class="cat__media"><img src="assets/img/photos/cat-bakes.jpg" alt="Bakes and tiffin" loading="lazy" width="700" height="700"></div>
+        <div class="cat__foot"><span class="cat__name">Bakes &amp; tiffin</span><span class="cat__n">64</span></div>
+      </a>
+      <a class="cat" href="catalog.html" data-cat="make">
+        <div class="cat__media"><img src="assets/img/photos/cat-ceramics.jpg" alt="Ceramics" loading="lazy" width="700" height="700"></div>
+        <div class="cat__foot"><span class="cat__name">Ceramics</span><span class="cat__n">31</span></div>
+      </a>
+      <a class="cat" href="catalog.html" data-cat="make">
+        <div class="cat__media"><img src="assets/img/photos/cat-prints.jpg" alt="Prints and art" loading="lazy" width="700" height="700"></div>
+        <div class="cat__foot"><span class="cat__name">Prints &amp; art</span><span class="cat__n">58</span></div>
+      </a>
+      <a class="cat" href="catalog.html" data-cat="make">
+        <div class="cat__media"><img src="assets/img/photos/cat-apparel.jpg" alt="Apparel and thrift" loading="lazy" width="700" height="700"></div>
+        <div class="cat__foot"><span class="cat__name">Apparel &amp; thrift</span><span class="cat__n">42</span></div>
+      </a>
+      <a class="cat" href="catalog.html" data-cat="build">
+        <div class="cat__media"><img src="assets/img/photos/cat-innovation.jpg" alt="Student innovations" loading="lazy" width="700" height="700"></div>
+        <div class="cat__foot"><span class="cat__name">Student innovations</span><span class="cat__n">26</span></div>
+      </a>
+      <a class="cat" href="catalog.html" data-cat="make">
+        <div class="cat__media"><img src="assets/img/photos/cat-plants.jpg" alt="Plants" loading="lazy" width="700" height="700"></div>
+        <div class="cat__foot"><span class="cat__name">Plants</span><span class="cat__n">19</span></div>
+      </a>
+      <a class="cat" href="catalog.html" data-cat="make">
+        <div class="cat__media"><img src="assets/img/photos/cat-stationery.jpg" alt="Stationery" loading="lazy" width="700" height="700"></div>
+        <div class="cat__foot"><span class="cat__name">Stationery</span><span class="cat__n">27</span></div>
+      </a>
+      <a class="cat" href="catalog.html" data-cat="make">
+        <div class="cat__media"><img src="assets/img/photos/cat-jewellery.jpg" alt="Jewellery" loading="lazy" width="700" height="700"></div>
+        <div class="cat__foot"><span class="cat__name">Jewellery</span><span class="cat__n">23</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="section--tight">
+  <div class="wrap">
+    <div class="block-head">
+      <div class="block-head__left">
+        <span class="label">New this week</span>
+        <div class="tabs" role="tablist" data-tabs="#new-grid">
+          <button class="tab" role="tab" aria-selected="true" data-tab="all">All</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="food">Food</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="object">Objects</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="build">Innovations</button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="paper">Paper</button>
+        </div>
+      </div>
+      <a class="arrow-link" href="catalog.html">All 218 products <span>→</span></a>
+    </div>
+    <div class="grid-products reveal" id="new-grid">
+      <article class="card" data-cat="food">
+        <div class="card__media">
+          <div class="card__flags"><span class="tag">New</span></div>
+          <button class="card__fav" data-fav aria-pressed="false" aria-label="Save Salted Brownie Slab"><svg width="17" height="17"><use href="#i-heart"/></svg></button>
+          <a href="product.html" aria-label="Salted Brownie Slab"><img src="assets/img/photos/prod-brownies.jpg" alt="Salted Brownie Slab" loading="lazy" width="800" height="1000"></a>
+          <button class="card__quick" data-add="Salted Brownie Slab">Add to bag</button>
+        </div>
+        <div class="card__body">
+          <p class="card__maker">Mitali Bakes · Food Tech</p>
+          <a class="card__name" href="product.html">Salted Brownie Slab</a>
+          <div class="card__row"><span class="card__price">₹240</span><span class="card__note">Baked Mon &amp; Thu</span></div>
+        </div>
+      </article>
+      <article class="card" data-cat="object">
+        <div class="card__media">
+          <div class="card__flags"><span class="tag">New</span></div>
+          <button class="card__fav" data-fav aria-pressed="false" aria-label="Save Speckled Stoneware Set"><svg width="17" height="17"><use href="#i-heart"/></svg></button>
+          <a href="product.html" aria-label="Speckled Stoneware Set"><img src="assets/img/photos/cat-ceramics.jpg" alt="Speckled Stoneware Set" loading="lazy" width="800" height="1000"></a>
+          <button class="card__quick" data-add="Speckled Stoneware Set">Add to bag</button>
+        </div>
+        <div class="card__body">
+          <p class="card__maker">Clay by Aarohi · Fine Arts</p>
+          <a class="card__name" href="product.html">Speckled Stoneware Set</a>
+          <div class="card__row"><span class="card__price">₹1,240</span><span class="card__note">Four pieces</span></div>
+        </div>
+      </article>
+      <article class="card" data-cat="food">
+        <div class="card__media">
+          <button class="card__fav" data-fav aria-pressed="false" aria-label="Save Chocolate Truffle Box"><svg width="17" height="17"><use href="#i-heart"/></svg></button>
+          <a href="product.html" aria-label="Chocolate Truffle Box"><img src="assets/img/photos/prod-truffles.jpg" alt="Chocolate Truffle Box" loading="lazy" width="800" height="1000"></a>
+          <button class="card__quick" data-add="Chocolate Truffle Box">Add to bag</button>
+        </div>
+        <div class="card__body">
+          <p class="card__maker">Mitali Bakes · Food Tech</p>
+          <a class="card__name" href="product.html">Chocolate Truffle Box</a>
+          <div class="card__row"><span class="card__price">₹420</span><span class="card__note">Twelve pieces</span></div>
+        </div>
+      </article>
+      <article class="card" data-cat="build">
+        <div class="card__media">
+          <div class="card__flags"><span class="tag tag--red">Innovation</span></div>
+          <button class="card__fav" data-fav aria-pressed="false" aria-label="Save Flat-pack Desk Tray"><svg width="17" height="17"><use href="#i-heart"/></svg></button>
+          <a href="product.html" aria-label="Flat-pack Desk Tray"><img src="assets/img/photos/prod-tray.jpg" alt="Flat-pack Desk Tray" loading="lazy" width="800" height="1000"></a>
+          <button class="card__quick" data-add="Flat-pack Desk Tray">Add to bag</button>
+        </div>
+        <div class="card__body">
+          <p class="card__maker">Pawar Works · Engineering</p>
+          <a class="card__name" href="product.html">Flat-pack Desk Tray</a>
+          <div class="card__row"><span class="card__price">₹760</span><span class="card__note">Birch ply</span></div>
+        </div>
+      </article>
+      <article class="card" data-cat="object">
+        <div class="card__media">
+          <button class="card__fav" data-fav aria-pressed="false" aria-label="Save Gold Chain Bracelet"><svg width="17" height="17"><use href="#i-heart"/></svg></button>
+          <a href="product.html" aria-label="Gold Chain Bracelet"><img src="assets/img/photos/prod-bracelet.jpg" alt="Gold Chain Bracelet" loading="lazy" width="800" height="1000"></a>
+          <button class="card__quick" data-add="Gold Chain Bracelet">Add to bag</button>
+        </div>
+        <div class="card__body">
+          <p class="card__maker">Mitti Studio · Fine Arts</p>
+          <a class="card__name" href="product.html">Gold Chain Bracelet</a>
+          <div class="card__row"><span class="card__price">₹890</span><span class="card__note">Made to order</span></div>
+        </div>
+      </article>
+      <article class="card" data-cat="object">
+        <div class="card__media">
+          <div class="card__flags"><span class="tag tag--paper">6 left</span></div>
+          <button class="card__fav" data-fav aria-pressed="false" aria-label="Save Cactus Trio, Terracotta"><svg width="17" height="17"><use href="#i-heart"/></svg></button>
+          <a href="product.html" aria-label="Cactus Trio, Terracotta"><img src="assets/img/photos/prod-cacti.jpg" alt="Cactus Trio, Terracotta" loading="lazy" width="800" height="1000"></a>
+          <button class="card__quick" data-add="Cactus Trio, Terracotta">Add to bag</button>
+        </div>
+        <div class="card__body">
+          <p class="card__maker">Green Desk · Computing</p>
+          <a class="card__name" href="product.html">Cactus Trio, Terracotta</a>
+          <div class="card__row"><span class="card__price">₹520</span><span class="card__note">6 left</span></div>
+        </div>
+      </article>
+      <article class="card" data-cat="paper">
+        <div class="card__media">
+          <button class="card__fav" data-fav aria-pressed="false" aria-label="Save Bound Notebook and Pen"><svg width="17" height="17"><use href="#i-heart"/></svg></button>
+          <a href="product.html" aria-label="Bound Notebook and Pen"><img src="assets/img/photos/prod-notebook.jpg" alt="Bound Notebook and Pen" loading="lazy" width="800" height="1000"></a>
+          <button class="card__quick" data-add="Bound Notebook and Pen">Add to bag</button>
+        </div>
+        <div class="card__body">
+          <p class="card__maker">Paper Katta · Design</p>
+          <a class="card__name" href="product.html">Bound Notebook &amp; Pen</a>
+          <div class="card__row"><span class="card__price">₹290</span><span class="card__note">120 gsm</span></div>
+        </div>
+      </article>
+      <article class="card" data-cat="food">
+        <div class="card__media">
+          <div class="card__flags"><span class="tag">New</span></div>
+          <button class="card__fav" data-fav aria-pressed="false" aria-label="Save Sourdough, Weekly Loaf"><svg width="17" height="17"><use href="#i-heart"/></svg></button>
+          <a href="product.html" aria-label="Sourdough, Weekly Loaf"><img src="assets/img/photos/prod-sourdough.jpg" alt="Sourdough, Weekly Loaf" loading="lazy" width="800" height="1000"></a>
+          <button class="card__quick" data-add="Sourdough, Weekly Loaf">Add to bag</button>
+        </div>
+        <div class="card__body">
+          <p class="card__maker">Dabba Daily · Food Tech</p>
+          <a class="card__name" href="product.html">Sourdough, Weekly Loaf</a>
+          <div class="card__row"><span class="card__price">₹180</span><span class="card__note">Collect Fridays</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section--tight">
+  <div class="wrap">
+    <div class="panels reveal">
+      <article class="panel">
+        <div class="panel__bg"><img src="assets/img/photos/panel-clearout.jpg" alt="" loading="lazy" width="1200" height="800"></div>
+        <span class="eyebrow">This week</span>
+        <h3>Final-year<br>clear-out</h3>
+        <p>Graduating students are selling studio gear, drafting boards and half a wardrobe.</p>
+        <a class="btn btn--invert" href="catalog.html">Browse thrift</a>
+      </article>
+
+      <article class="panel">
+        <div class="panel__bg"><img src="assets/img/photos/panel-pickup.jpg" alt="" loading="lazy" width="1200" height="800"></div>
+        <span class="eyebrow">Order ahead</span>
+        <h3>Collect between<br>two lectures</h3>
+        <p>Order before 11am and pick up from your own institute's counter the same afternoon.</p>
+        <a class="btn btn--invert" href="catalog.html">How pickup works</a>
+      </article>
+
+      <article class="panel panel--flat">
+        <span class="eyebrow" style="color:rgba(255,255,255,.75)">For makers</span>
+        <h3>A stall for<br>one week</h3>
+        <p style="color:rgba(255,255,255,.88)">Test an idea without committing a semester. Pick a week, get a table, keep what you earn.</p>
+        <a class="btn btn--invert" href="sell.html">See the terms</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="souvenir reveal">
+      <div class="souvenir__intro">
+        <div>
+          <span class="eyebrow">Souvenir shop</span>
+          <h2 style="margin-block:1rem .9rem">Something to<br>take with you.</h2>
+          <p>Official university merchandise, produced on campus and sold alongside everything else. Convocation, alumni visits, or a gift for the people at home.</p>
+        </div>
+        <a class="btn btn--invert" href="souvenirs.html">All souvenirs</a>
+      </div>
+      <div class="souvenir__items">
+        <article class="card">
+          <div class="card__media" style="aspect-ratio:1">
+            <a href="souvenirs.html" aria-label="Campus Tee"><img src="assets/img/photos/souv-tee.jpg" alt="Campus Tee" loading="lazy" width="700" height="700"></a>
+            <button class="card__quick" data-add="Campus Tee">Add to bag</button>
+          </div>
+          <div class="card__body">
+            <a class="card__name" href="souvenirs.html">Campus Tee</a>
+            <div class="card__row"><span class="card__price">₹640</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card__media" style="aspect-ratio:1">
+            <a href="souvenirs.html" aria-label="Campus Sweatshirt"><img src="assets/img/photos/souv-sweat.jpg" alt="Campus Sweatshirt" loading="lazy" width="700" height="700"></a>
+            <button class="card__quick" data-add="Campus Sweatshirt">Add to bag</button>
+          </div>
+          <div class="card__body">
+            <a class="card__name" href="souvenirs.html">Campus Sweatshirt</a>
+            <div class="card__row"><span class="card__price">₹1,450</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card__media" style="aspect-ratio:1">
+            <a href="souvenirs.html" aria-label="Daypack, Navy"><img src="assets/img/photos/souv-pack.jpg" alt="Daypack, Navy" loading="lazy" width="700" height="700"></a>
+            <button class="card__quick" data-add="Daypack, Navy">Add to bag</button>
+          </div>
+          <div class="card__body">
+            <a class="card__name" href="souvenirs.html">Daypack, Navy</a>
+            <div class="card__row"><span class="card__price">₹1,890</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card__media" style="aspect-ratio:1">
+            <a href="souvenirs.html" aria-label="Campus Kit, Three Piece"><img src="assets/img/photos/souv-kit.jpg" alt="Campus Kit, Three Piece" loading="lazy" width="700" height="700"></a>
+            <button class="card__quick" data-add="Campus Kit, Three Piece">Add to bag</button>
+          </div>
+          <div class="card__body">
+            <a class="card__name" href="souvenirs.html">Campus Kit, Three Piece</a>
+            <div class="card__row"><span class="card__price">₹1,100</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--ink" id="sell">
+  <div class="wrap">
+    <div class="terms">
+      <div>
+        <span class="eyebrow" style="color:var(--red)">Sell with us</span>
+        <h2 style="color:#fff;margin-block:1.1rem 1.2rem;font-size:var(--fs-display)">You decide how<br>long you <em>stay</em>.</h2>
+        <p style="color:rgba(255,255,255,.72);max-width:42ch;font-size:var(--fs-sm)">Most campus stores ask for a full academic year. We don't. Take a table for a week to test one product, a semester to build regulars, or a year to run it properly — and change your mind at any renewal.</p>
+        <div style="display:flex;gap:2px;margin-top:2rem;flex-wrap:wrap">
+          <a class="btn btn--red" href="sell.html">Apply for a stall</a>
+          <a class="btn btn--invert" href="sell.html#how">How it works</a>
+        </div>
+      </div>
+      <div>
+        <div class="term-list" data-choice-group="#term-note">
+        <button class="term" data-choice="Trial run, shared table" aria-pressed="false">
+          <span><span class="term__name">One week</span><span class="term__desc">Trial run, shared table</span></span>
+          <span class="term__price">₹150</span>
+        </button>
+        <button class="term" data-choice="Named stall, full listing" aria-pressed="false">
+          <span><span class="term__name">One month</span><span class="term__desc">Named stall, full listing</span></span>
+          <span class="term__price">₹450</span>
+        </button>
+        <button class="term" data-choice="Fixed spot, storage, promotion" aria-pressed="true">
+          <span><span class="term__name">One semester</span><span class="term__desc">Fixed spot, storage, promotion</span></span>
+          <span class="term__price">₹1,800</span>
+        </button>
+        <button class="term" data-choice="Everything, two months free" aria-pressed="false">
+          <span><span class="term__name">One year</span><span class="term__desc">Everything, two months free</span></span>
+          <span class="term__price">₹3,000</span>
+        </button>
+        </div>
+        <p class="label" style="margin-top:1rem;color:rgba(255,255,255,.45)">Terms renew only when you confirm · first term free on scholarship</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section--tight">
+  <div class="wrap">
+    <div class="numbers">
+      <div class="number"><p class="number__n">218</p><p class="number__l">Makers across campus</p></div>
+      <div class="number"><p class="number__n">9</p><p class="number__l">Institutes with a stall zone</p></div>
+      <div class="number"><p class="number__n">₹0</p><p class="number__l">Commission under ₹500</p></div>
+      <div class="number"><p class="number__n">4<span class="u">min</span></p><p class="number__l">Average walk to a stall</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="wrap" style="text-align:center">
+    <span class="eyebrow">Anyone on campus</span>
+    <h2 class="display" style="margin-block:1.1rem 1.25rem;max-width:16ch;margin-inline:auto">Students, scholars, faculty and staff.</h2>
+    <p class="lede" style="margin-inline:auto">Bring something you make, pick a term, and we will find you a table in your own institute.</p>
+    <div style="display:flex;gap:2px;justify-content:center;flex-wrap:wrap;margin-top:2rem">
+      <a class="btn btn--solid btn--lg" href="sell.html">Open a stall</a>
+      <a class="btn btn--lg" href="catalog.html">Shop first</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <div>
+        <a class="wordmark" href="index.html" style="font-size:1.15rem">VishwaKart<i aria-hidden="true"></i></a>
+        <p class="small muted" style="margin-top:0.9rem;max-width:34ch">The campus entrepreneurship store and souvenir shop at MIT ADT University. Everything here was made by someone on this campus.</p>
+        <form class="newsletter" data-demo-form="You are on the list">
+          <input type="email" placeholder="Email for launch updates" aria-label="Email address" required>
+          <button class="btn btn--solid" type="submit">Join</button>
+        </form>
+        <div class="univ">
+          <span class="univ__slot">LOGO</span>
+          <p>An initiative at<br><b>MIT ADT University</b>, Pune</p>
+        </div>
+      </div>
+
+      <div>
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="catalog.html">Everything</a></li>
+          <li><a href="catalog.html">Bakes &amp; tiffin</a></li>
+          <li><a href="catalog.html">Ceramics</a></li>
+          <li><a href="catalog.html">Prints &amp; art</a></li>
+          <li><a href="catalog.html">Student innovations</a></li>
+          <li><a href="souvenirs.html">Souvenir shop</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Institutes</h4>
+        <ul>
+          <li><a href="catalog.html#institutes">Institute of Design</a></li>
+          <li><a href="catalog.html#institutes">School of Engineering</a></li>
+          <li><a href="catalog.html#institutes">School of Computing</a></li>
+          <li><a href="catalog.html#institutes">College of Management</a></li>
+          <li><a href="catalog.html#institutes">School of Fine Arts</a></li>
+          <li><a href="catalog.html#institutes">All nine</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Sell</h4>
+        <ul>
+          <li><a href="sell.html">Open a stall</a></li>
+          <li><a href="sell.html#terms">Terms &amp; pricing</a></li>
+          <li><a href="sell.html#how">How it works</a></li>
+          <li><a href="sell.html#faq">FSSAI help</a></li>
+          <li><a href="sell.html#faq">Payouts</a></li>
+          <li><a href="sell.html#faq">Questions</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap footer__big" aria-hidden="true">
+    <span class="wordmark">V I S H W A K A R T</span>
+  </div>
+
+  <div class="wrap">
+    <div class="footer__legal">
+      <p>© 2026 VishwaKart — a student initiative at MIT ADT University, Rajbaug, Loni Kalbhor, Pune</p>
+      <ul>
+        <li><a href="#privacy">Privacy</a></li>
+        <li><a href="#terms">Terms</a></li>
+        <li><a href="#accessibility">Accessibility</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/app.js"></script>
+</body>
+</html>

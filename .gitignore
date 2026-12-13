@@ -1,0 +1,9 @@
+# review + working artefacts
+tools/shots/
+tools/pool/
+__pycache__/
+*.pyc
+
+# OS noise
+.DS_Store
+Thumbs.db
