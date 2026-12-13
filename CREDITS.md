@@ -45,7 +45,7 @@ site picks it up with no code change.
 | `inst-foodtech.jpg` | Pilot kitchen bench | https://unsplash.com/photos/1587248720327-8eb72564be1e |
 | `inst-management.jpg` | Library corridor | https://unsplash.com/photos/1427504494785-3a9ca7044f45 |
 | `inst-manet.jpg` | Open quarterdeck at dusk | https://unsplash.com/photos/1541339907198-e08756dedf3f |
-| `maker-01.jpg` | Potter throwing a bowl on the wheel | https://unsplash.com/photos/1493106641515-6b5631de4bb9 |
+| `maker-01.jpg` | Painter at work in the studio | Supplied by the project owner |
 | `maker-02.jpg` | Fabricator welding in the workshop | https://unsplash.com/photos/1504328345606-18bbc8c9d7d1 |
 | `maker-03.jpg` | Product designer drafting at a bench | https://unsplash.com/photos/1581092160562-40aa08e78837 |
 | `maker-04.jpg` | Jeweller wearing her own work | https://unsplash.com/photos/1611652022419-a9419f74343d |

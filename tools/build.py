@@ -37,7 +37,7 @@ INSTITUTES = [
 ]
 
 MAKERS = [
-    ("Aarohi Kulkarni", "Ceramicist", "Fine Arts", "maker-01"),
+    ("Aarohi Kulkarni", "Painter", "Fine Arts", "maker-01"),
     ("Rohan Pawar", "Fabricator", "Engineering", "maker-02"),
     ("Arjun Mehta", "Product designer", "Design", "maker-03"),
     ("Sanya Iyer", "Jeweller", "Fine Arts", "maker-04"),

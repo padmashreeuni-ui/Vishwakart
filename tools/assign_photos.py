@@ -16,10 +16,13 @@ POOL = ROOT / "tools" / "pool"
 OUT = ROOT / "assets" / "img" / "photos"
 MANIFEST = ROOT / "tools" / "photos.json"
 
+# Slots NOT listed here hold photography supplied by the project owner. Leaving
+# them out is what stops this script from overwriting it on the next run.
+#   maker-01.jpg — painting studio, supplied 2026-12-13
+#
 # slot file  ->  unsplash photo id in the pool
 MAP = {
     # makers — people at work
-    "maker-01.jpg": "1493106641515-6b5631de4bb9",   # hands throwing a pot
     "maker-02.jpg": "1504328345606-18bbc8c9d7d1",   # welding, sparks
     "maker-03.jpg": "1581092160562-40aa08e78837",   # drafting at a bench
     "maker-04.jpg": "1611652022419-a9419f74343d",   # wearing her own necklace
