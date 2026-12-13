@@ -38,14 +38,41 @@ the headlines their sharp editorial cut. Archivo everywhere else, and at 10px up
 with 0.135em tracking for every label, count, price and nav item. Both self-hosted in
 `assets/fonts/`, so the site makes no third-party request at runtime.
 
-**Colour** — white paper, near-black ink, and a single vermilion (`#E8380D`) that appears
-only on live indicators, the "Innovation" tag, one editorial panel, and hover states.
+**Colour** — white paper, near-black ink, and the MIT ADT purple (`#532D7E`), sampled
+directly from the institutional mark. It carries live indicators, the Innovation tag,
+one editorial panel, the filled bag counter and every hover state.
+
+Purple loses its separation against near-black, so on dark surfaces the accent switches
+to the gold from the same marks (`#C0A464`). That is handled by a single scoped rule in
+section 24b rather than per-component overrides, so the two can never drift apart.
 
 **Glass** — used in exactly two places where something floats above content: the header
 once it leaves the top of the page, and the institute switcher panel.
 
+**Logos** — the header and footer carry a three-mark lockup: VishwaKart, then Crieya
+Research Park Foundation, then MIT ADT University, separated by a hairline so the first
+reads as the brand and the other two as the bodies behind it. The two badge logos were
+supplied as JPEGs on solid grounds and are masked to clean circles by
+`tools/make_logos.py`; the MIT ADT lockup has only its *outer* white cleared, so the
+white inside the dome and the lettering survives. Below 860px the partner marks drop and
+the VishwaKart badge stands alone.
+
 **Photography** — 41 photographs, every one reviewed before placement, centre-cropped to
 three ratios (4:5 portrait, 3:2 landscape, 1:1 square). Sources in `CREDITS.md`.
+
+## Bag and saved items
+
+Both counters run through one helper in `app.js` (`makeCounter`), which owns the number,
+the filled state and the bump animation together, so they cannot fall out of step.
+
+- A counter fills purple only while it actually holds something; empty reads grey.
+- Adding bumps the counter, swaps the button to **Added** for 1.4s, and raises a toast.
+- The save control sits on every card at rest rather than appearing on hover, uses a
+  bookmark rather than a heart, and fills purple once pressed.
+
+One thing worth knowing if you edit the cards: the card image scales on hover, which
+promotes it into its own stacking context. The overlay controls therefore carry an
+explicit `z-index: 2` — without it the image paints over them and swallows the clicks.
 
 ## Accessibility
 
@@ -88,6 +115,8 @@ self-hosted fonts under its `file://` CORS rules.
     ├── fetch_pool.py         downloads candidate photographs
     ├── assign_photos.py      crops reviewed photographs into slots
     ├── make_placeholders.py  fills any empty slot with a sized placeholder
+    ├── make_logos.py         masks the supplied logos to circles / clears outer white
+    ├── logo-src/             the logos exactly as supplied
     └── shoot.py              screenshots pages for review
 ```
 
@@ -108,9 +137,9 @@ fills slots that are empty.
 
 ## A note on branding
 
-The VishwaKart wordmark and the whole visual system are original work for this project.
-The university's own logo is deliberately **not** reproduced — the footer carries a marked
-placeholder (`.univ__slot`) for whoever has the right to use it.
+The layout, type system and palette are original work for this project. The three logos
+were supplied by the project owner and are reproduced as given; originals are kept in
+`tools/logo-src/` so the masks can be regenerated at any size.
 
 Makers, products, prices and statistics are realistic placeholders for design purposes.
 

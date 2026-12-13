@@ -15,7 +15,8 @@
 <a class="skip-link" href="#main">Skip to content</a>
 
 <svg style="display:none" aria-hidden="true">
-  <symbol id="i-heart" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M9 15S3 11.4 3 7.4A3.5 3.5 0 0 1 9 5.2a3.5 3.5 0 0 1 6 2.2c0 4-6 7.6-6 7.6Z" stroke-linejoin="round"/></symbol>
+  <symbol id="i-save" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4.2 2.6h9.6v12.8L9 11.9l-4.8 3.5Z" stroke-linejoin="round"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3.6 5.6h10.8l.7 9.1a.85.85 0 0 1-.85.9H3.75a.85.85 0 0 1-.85-.9Z" stroke-linejoin="round"/><path d="M6.4 7.2V4.9a2.6 2.6 0 0 1 5.2 0v2.3" stroke-linecap="round"/></symbol>
   <symbol id="i-chev" viewBox="0 0 10 7" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M1 1.2 5 5.2l4-4"/></symbol>
   <symbol id="i-left" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M6 1 1 6l5 5M1 6h14"/></symbol>
   <symbol id="i-right" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.3"><path d="m10 1 5 5-5 5M15 6H1"/></symbol>
@@ -41,7 +42,14 @@
 
 <header class="header">
   <div class="wrap header__inner">
-    <a class="wordmark" href="index.html" aria-label="VishwaKart home">VishwaKart<i aria-hidden="true"></i></a>
+    <a class="lockup" href="index.html" aria-label="VishwaKart home">
+      <img class="lockup__mark" src="assets/img/logos/vishwakart.png" alt="VishwaKart" width="320" height="320">
+      <span class="lockup__rule" aria-hidden="true"></span>
+      <span class="lockup__partners">
+        <img class="lockup__crpf" src="assets/img/logos/crpf.png" alt="Crieya Research Park Foundation" width="320" height="320">
+        <img class="lockup__mit" src="assets/img/logos/mitadt.png" alt="MIT ADT University, Pune" width="517" height="200">
+      </span>
+    </a>
 
     <nav class="nav" aria-label="Primary">
       <a href="catalog.html">Shop</a>
@@ -74,8 +82,14 @@
         </div>
       </div>
       <a class="tool tool--hide" href="#search">Search</a>
-      <a class="tool tool--hide" href="#saved">Saved (<span data-wish-count>0</span>)</a>
-      <a class="tool" href="#bag">Bag (<span data-bag-count>2</span>)</a>
+      <a class="tool tool--hide" href="#saved" data-tool="saved">
+        <svg width="16" height="16" aria-hidden="true"><use href="#i-save"/></svg>
+        Saved <span class="tool__n" data-wish-count>0</span>
+      </a>
+      <a class="tool" href="#bag" data-tool="bag">
+        <svg width="16" height="16" aria-hidden="true"><use href="#i-bag"/></svg>
+        Bag <span class="tool__n" data-bag-count>2</span>
+      </a>
       <button class="tool burger" aria-label="Menu"><svg width="18" height="18" aria-hidden="true"><use href="#i-menu"/></svg></button>
     </div>
   </div>
@@ -340,7 +354,7 @@
       <article class="card" data-cat="food">
         <div class="card__media">
           <div class="card__flags"><span class="tag">New</span></div>
-          <button class="card__fav" data-fav aria-pressed="false" aria-label="Save Salted Brownie Slab"><svg width="17" height="17"><use href="#i-heart"/></svg></button>
+          <button class="card__save" data-fav="Salted Brownie Slab" aria-pressed="false" aria-label="Save Salted Brownie Slab for later"><svg width="16" height="16"><use href="#i-save"/></svg></button>
           <a href="product.html" aria-label="Salted Brownie Slab"><img src="assets/img/photos/prod-brownies.jpg" alt="Salted Brownie Slab" loading="lazy" width="800" height="1000"></a>
           <button class="card__quick" data-add="Salted Brownie Slab">Add to bag</button>
         </div>
@@ -353,7 +367,7 @@
       <article class="card" data-cat="object">
         <div class="card__media">
           <div class="card__flags"><span class="tag">New</span></div>
-          <button class="card__fav" data-fav aria-pressed="false" aria-label="Save Speckled Stoneware Set"><svg width="17" height="17"><use href="#i-heart"/></svg></button>
+          <button class="card__save" data-fav="Speckled Stoneware Set" aria-pressed="false" aria-label="Save Speckled Stoneware Set for later"><svg width="16" height="16"><use href="#i-save"/></svg></button>
           <a href="product.html" aria-label="Speckled Stoneware Set"><img src="assets/img/photos/cat-ceramics.jpg" alt="Speckled Stoneware Set" loading="lazy" width="800" height="1000"></a>
           <button class="card__quick" data-add="Speckled Stoneware Set">Add to bag</button>
         </div>
@@ -365,7 +379,7 @@
       </article>
       <article class="card" data-cat="food">
         <div class="card__media">
-          <button class="card__fav" data-fav aria-pressed="false" aria-label="Save Chocolate Truffle Box"><svg width="17" height="17"><use href="#i-heart"/></svg></button>
+          <button class="card__save" data-fav="Chocolate Truffle Box" aria-pressed="false" aria-label="Save Chocolate Truffle Box for later"><svg width="16" height="16"><use href="#i-save"/></svg></button>
           <a href="product.html" aria-label="Chocolate Truffle Box"><img src="assets/img/photos/prod-truffles.jpg" alt="Chocolate Truffle Box" loading="lazy" width="800" height="1000"></a>
           <button class="card__quick" data-add="Chocolate Truffle Box">Add to bag</button>
         </div>
@@ -377,8 +391,8 @@
       </article>
       <article class="card" data-cat="build">
         <div class="card__media">
-          <div class="card__flags"><span class="tag tag--red">Innovation</span></div>
-          <button class="card__fav" data-fav aria-pressed="false" aria-label="Save Flat-pack Desk Tray"><svg width="17" height="17"><use href="#i-heart"/></svg></button>
+          <div class="card__flags"><span class="tag tag--accent">Innovation</span></div>
+          <button class="card__save" data-fav="Flat-pack Desk Tray" aria-pressed="false" aria-label="Save Flat-pack Desk Tray for later"><svg width="16" height="16"><use href="#i-save"/></svg></button>
           <a href="product.html" aria-label="Flat-pack Desk Tray"><img src="assets/img/photos/prod-tray.jpg" alt="Flat-pack Desk Tray" loading="lazy" width="800" height="1000"></a>
           <button class="card__quick" data-add="Flat-pack Desk Tray">Add to bag</button>
         </div>
@@ -390,7 +404,7 @@
       </article>
       <article class="card" data-cat="object">
         <div class="card__media">
-          <button class="card__fav" data-fav aria-pressed="false" aria-label="Save Gold Chain Bracelet"><svg width="17" height="17"><use href="#i-heart"/></svg></button>
+          <button class="card__save" data-fav="Gold Chain Bracelet" aria-pressed="false" aria-label="Save Gold Chain Bracelet for later"><svg width="16" height="16"><use href="#i-save"/></svg></button>
           <a href="product.html" aria-label="Gold Chain Bracelet"><img src="assets/img/photos/prod-bracelet.jpg" alt="Gold Chain Bracelet" loading="lazy" width="800" height="1000"></a>
           <button class="card__quick" data-add="Gold Chain Bracelet">Add to bag</button>
         </div>
@@ -403,7 +417,7 @@
       <article class="card" data-cat="object">
         <div class="card__media">
           <div class="card__flags"><span class="tag tag--paper">6 left</span></div>
-          <button class="card__fav" data-fav aria-pressed="false" aria-label="Save Cactus Trio, Terracotta"><svg width="17" height="17"><use href="#i-heart"/></svg></button>
+          <button class="card__save" data-fav="Cactus Trio, Terracotta" aria-pressed="false" aria-label="Save Cactus Trio, Terracotta for later"><svg width="16" height="16"><use href="#i-save"/></svg></button>
           <a href="product.html" aria-label="Cactus Trio, Terracotta"><img src="assets/img/photos/prod-cacti.jpg" alt="Cactus Trio, Terracotta" loading="lazy" width="800" height="1000"></a>
           <button class="card__quick" data-add="Cactus Trio, Terracotta">Add to bag</button>
         </div>
@@ -415,7 +429,7 @@
       </article>
       <article class="card" data-cat="paper">
         <div class="card__media">
-          <button class="card__fav" data-fav aria-pressed="false" aria-label="Save Bound Notebook and Pen"><svg width="17" height="17"><use href="#i-heart"/></svg></button>
+          <button class="card__save" data-fav="Bound Notebook and Pen" aria-pressed="false" aria-label="Save Bound Notebook and Pen for later"><svg width="16" height="16"><use href="#i-save"/></svg></button>
           <a href="product.html" aria-label="Bound Notebook and Pen"><img src="assets/img/photos/prod-notebook.jpg" alt="Bound Notebook and Pen" loading="lazy" width="800" height="1000"></a>
           <button class="card__quick" data-add="Bound Notebook and Pen">Add to bag</button>
         </div>
@@ -428,7 +442,7 @@
       <article class="card" data-cat="food">
         <div class="card__media">
           <div class="card__flags"><span class="tag">New</span></div>
-          <button class="card__fav" data-fav aria-pressed="false" aria-label="Save Sourdough, Weekly Loaf"><svg width="17" height="17"><use href="#i-heart"/></svg></button>
+          <button class="card__save" data-fav="Sourdough, Weekly Loaf" aria-pressed="false" aria-label="Save Sourdough, Weekly Loaf for later"><svg width="16" height="16"><use href="#i-save"/></svg></button>
           <a href="product.html" aria-label="Sourdough, Weekly Loaf"><img src="assets/img/photos/prod-sourdough.jpg" alt="Sourdough, Weekly Loaf" loading="lazy" width="800" height="1000"></a>
           <button class="card__quick" data-add="Sourdough, Weekly Loaf">Add to bag</button>
         </div>
@@ -532,11 +546,11 @@
   <div class="wrap">
     <div class="terms">
       <div>
-        <span class="eyebrow" style="color:var(--red)">Sell with us</span>
+        <span class="eyebrow">Sell with us</span>
         <h2 style="color:#fff;margin-block:1.1rem 1.2rem;font-size:var(--fs-display)">You decide how<br>long you <em>stay</em>.</h2>
         <p style="color:rgba(255,255,255,.72);max-width:42ch;font-size:var(--fs-sm)">Most campus stores ask for a full academic year. We don't. Take a table for a week to test one product, a semester to build regulars, or a year to run it properly — and change your mind at any renewal.</p>
         <div style="display:flex;gap:2px;margin-top:2rem;flex-wrap:wrap">
-          <a class="btn btn--red" href="sell.html">Apply for a stall</a>
+          <a class="btn btn--accent" href="sell.html">Apply for a stall</a>
           <a class="btn btn--invert" href="sell.html#how">How it works</a>
         </div>
       </div>
@@ -594,15 +608,17 @@
   <div class="wrap">
     <div class="footer__top">
       <div>
-        <a class="wordmark" href="index.html" style="font-size:1.15rem">VishwaKart<i aria-hidden="true"></i></a>
+        <img src="assets/img/logos/vishwakart.png" alt="VishwaKart" width="320" height="320" style="width:56px;height:56px">
         <p class="small muted" style="margin-top:0.9rem;max-width:34ch">The campus entrepreneurship store and souvenir shop at MIT ADT University. Everything here was made by someone on this campus.</p>
         <form class="newsletter" data-demo-form="You are on the list">
           <input type="email" placeholder="Email for launch updates" aria-label="Email address" required>
           <button class="btn btn--solid" type="submit">Join</button>
         </form>
-        <div class="univ">
-          <span class="univ__slot">LOGO</span>
-          <p>An initiative at<br><b>MIT ADT University</b>, Pune</p>
+        <p class="label label--muted" style="margin-top:1.5rem">An initiative of</p>
+        <div class="footer__lockup">
+          <img class="lockup__crpf" src="assets/img/logos/crpf.png" alt="Crieya Research Park Foundation" width="320" height="320">
+          <span class="lockup__rule" aria-hidden="true"></span>
+          <img class="lockup__mit" src="assets/img/logos/mitadt.png" alt="MIT ADT University, Pune" width="517" height="200">
         </div>
       </div>
 
@@ -645,7 +661,7 @@
   </div>
 
   <div class="wrap footer__big" aria-hidden="true">
-    <span class="wordmark">V I S H W A K A R T</span>
+    <span class="footer__ghost"><span>V</span><span>I</span><span>S</span><span>H</span><span>W</span><span>A</span><span>K</span><span>A</span><span>R</span><span>T</span></span>
   </div>
 
   <div class="wrap">

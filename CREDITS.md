@@ -1,4 +1,19 @@
-# Photo credits
+# Credits
+
+## Logos
+
+Supplied by the project owner and reproduced as given. Originals are in
+`tools/logo-src/`; `tools/make_logos.py` regenerates the masked versions.
+
+| File | Mark |
+|---|---|
+| `assets/img/logos/vishwakart.png` | VishwaKart |
+| `assets/img/logos/crpf.png` | Crieya Research Park Foundation |
+| `assets/img/logos/mitadt.png` | MIT ADT University, Pune |
+
+The brand purple `#532D7E` and the gold `#C0A464` are sampled from these marks.
+
+## Photographs
 
 Every photograph on this site comes from [Unsplash](https://unsplash.com) and is used
 under the [Unsplash License](https://unsplash.com/license), which permits free commercial

@@ -13,7 +13,8 @@ P = "assets/img/photos/"
 
 # --------------------------------------------------------------- icons
 SPRITE = """<svg style="display:none" aria-hidden="true">
-  <symbol id="i-heart" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M9 15S3 11.4 3 7.4A3.5 3.5 0 0 1 9 5.2a3.5 3.5 0 0 1 6 2.2c0 4-6 7.6-6 7.6Z" stroke-linejoin="round"/></symbol>
+  <symbol id="i-save" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4.2 2.6h9.6v12.8L9 11.9l-4.8 3.5Z" stroke-linejoin="round"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3.6 5.6h10.8l.7 9.1a.85.85 0 0 1-.85.9H3.75a.85.85 0 0 1-.85-.9Z" stroke-linejoin="round"/><path d="M6.4 7.2V4.9a2.6 2.6 0 0 1 5.2 0v2.3" stroke-linecap="round"/></symbol>
   <symbol id="i-chev" viewBox="0 0 10 7" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M1 1.2 5 5.2l4-4"/></symbol>
   <symbol id="i-left" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M6 1 1 6l5 5M1 6h14"/></symbol>
   <symbol id="i-right" viewBox="0 0 16 12" fill="none" stroke="currentColor" stroke-width="1.3"><path d="m10 1 5 5-5 5M15 6H1"/></symbol>
@@ -80,7 +81,7 @@ SOUVENIRS = [
 FLAGS = {
     "new": '<span class="tag">New</span>',
     "low": '<span class="tag tag--paper">6 left</span>',
-    "innov": '<span class="tag tag--red">Innovation</span>',
+    "innov": '<span class="tag tag--accent">Innovation</span>',
 }
 
 NAV = [("catalog.html", "Shop", "shop"), ("catalog.html#institutes", "Institutes", "inst"),
@@ -118,7 +119,14 @@ def header(active=""):
         % (esc(n), "false", n, c) for n, _, c, _, _ in INSTITUTES)
     return """<header class="header">
   <div class="wrap header__inner">
-    <a class="wordmark" href="index.html" aria-label="VishwaKart home">VishwaKart<i aria-hidden="true"></i></a>
+    <a class="lockup" href="index.html" aria-label="VishwaKart home">
+      <img class="lockup__mark" src="assets/img/logos/vishwakart.png" alt="VishwaKart" width="320" height="320">
+      <span class="lockup__rule" aria-hidden="true"></span>
+      <span class="lockup__partners">
+        <img class="lockup__crpf" src="assets/img/logos/crpf.png" alt="Crieya Research Park Foundation" width="320" height="320">
+        <img class="lockup__mit" src="assets/img/logos/mitadt.png" alt="MIT ADT University, Pune" width="517" height="200">
+      </span>
+    </a>
 
     <nav class="nav" aria-label="Primary">
       %s
@@ -139,8 +147,14 @@ def header(active=""):
         </div>
       </div>
       <a class="tool tool--hide" href="#search">Search</a>
-      <a class="tool tool--hide" href="#saved">Saved (<span data-wish-count>0</span>)</a>
-      <a class="tool" href="#bag">Bag (<span data-bag-count>2</span>)</a>
+      <a class="tool tool--hide" href="#saved" data-tool="saved">
+        <svg width="16" height="16" aria-hidden="true"><use href="#i-save"/></svg>
+        Saved <span class="tool__n" data-wish-count>0</span>
+      </a>
+      <a class="tool" href="#bag" data-tool="bag">
+        <svg width="16" height="16" aria-hidden="true"><use href="#i-bag"/></svg>
+        Bag <span class="tool__n" data-bag-count>2</span>
+      </a>
       <button class="tool burger" aria-label="Menu"><svg width="18" height="18" aria-hidden="true"><use href="#i-menu"/></svg></button>
     </div>
   </div>
@@ -151,15 +165,17 @@ FOOTER = """<footer class="footer">
   <div class="wrap">
     <div class="footer__top">
       <div>
-        <a class="wordmark" href="index.html" style="font-size:1.15rem">VishwaKart<i aria-hidden="true"></i></a>
+        <img src="assets/img/logos/vishwakart.png" alt="VishwaKart" width="320" height="320" style="width:56px;height:56px">
         <p class="small muted" style="margin-top:0.9rem;max-width:34ch">The campus entrepreneurship store and souvenir shop at MIT ADT University. Everything here was made by someone on this campus.</p>
         <form class="newsletter" data-demo-form="You are on the list">
           <input type="email" placeholder="Email for launch updates" aria-label="Email address" required>
           <button class="btn btn--solid" type="submit">Join</button>
         </form>
-        <div class="univ">
-          <span class="univ__slot">LOGO</span>
-          <p>An initiative at<br><b>MIT ADT University</b>, Pune</p>
+        <p class="label label--muted" style="margin-top:1.5rem">An initiative of</p>
+        <div class="footer__lockup">
+          <img class="lockup__crpf" src="assets/img/logos/crpf.png" alt="Crieya Research Park Foundation" width="320" height="320">
+          <span class="lockup__rule" aria-hidden="true"></span>
+          <img class="lockup__mit" src="assets/img/logos/mitadt.png" alt="MIT ADT University, Pune" width="517" height="200">
         </div>
       </div>
 
@@ -202,7 +218,7 @@ FOOTER = """<footer class="footer">
   </div>
 
   <div class="wrap footer__big" aria-hidden="true">
-    <span class="wordmark">V I S H W A K A R T</span>
+    <span class="footer__ghost"><span>V</span><span>I</span><span>S</span><span>H</span><span>W</span><span>A</span><span>K</span><span>A</span><span>R</span><span>T</span></span>
   </div>
 
   <div class="wrap">
@@ -261,7 +277,7 @@ def card(p):
     flags = '\n          <div class="card__flags">%s</div>' % FLAGS[flag] if flag else ""
     return """      <article class="card" data-cat="%s">
         <div class="card__media">%s
-          <button class="card__fav" data-fav aria-pressed="false" aria-label="Save %s"><svg width="17" height="17"><use href="#i-heart"/></svg></button>
+          <button class="card__save" data-fav="%s" aria-pressed="false" aria-label="Save %s for later"><svg width="16" height="16"><use href="#i-save"/></svg></button>
           <a href="product.html" aria-label="%s"><img src="%s%s.jpg" alt="%s" loading="lazy" width="800" height="1000"></a>
           <button class="card__quick" data-add="%s">Add to bag</button>
         </div>
@@ -270,7 +286,7 @@ def card(p):
           <a class="card__name" href="product.html">%s</a>
           <div class="card__row"><span class="card__price">₹%s</span><span class="card__note">%s</span></div>
         </div>
-      </article>""" % (cat, flags, plain, plain, P, photo, plain, plain, maker, inst, name, price, note)
+      </article>""" % (cat, flags, plain, plain, plain, P, photo, plain, plain, maker, inst, name, price, note)
 
 
 def grid(items):
@@ -489,11 +505,11 @@ def build_index():
   <div class="wrap">
     <div class="terms">
       <div>
-        <span class="eyebrow" style="color:var(--red)">Sell with us</span>
+        <span class="eyebrow">Sell with us</span>
         <h2 style="color:#fff;margin-block:1.1rem 1.2rem;font-size:var(--fs-display)">You decide how<br>long you <em>stay</em>.</h2>
         <p style="color:rgba(255,255,255,.72);max-width:42ch;font-size:var(--fs-sm)">Most campus stores ask for a full academic year. We don't. Take a table for a week to test one product, a semester to build regulars, or a year to run it properly — and change your mind at any renewal.</p>
         <div style="display:flex;gap:2px;margin-top:2rem;flex-wrap:wrap">
-          <a class="btn btn--red" href="sell.html">Apply for a stall</a>
+          <a class="btn btn--accent" href="sell.html">Apply for a stall</a>
           <a class="btn btn--invert" href="sell.html#how">How it works</a>
         </div>
       </div>
@@ -880,7 +896,7 @@ def build_sell():
         name, price, per, feat, forwho, feats = p
         li = "\n            ".join(
             '<li><svg width="11" height="11"><use href="#i-check"/></svg> <span>%s</span></li>' % f for f in feats)
-        tag = '<span class="plan__tag tag tag--red">Most picked</span>' if feat else ""
+        tag = '<span class="plan__tag tag tag--accent">Most picked</span>' if feat else ""
         return """<article class="plan%s">
           %s
           <p class="plan__name">%s</p>
@@ -970,13 +986,13 @@ def build_sell():
 
 <section class="section section--ink">
   <div class="wrap" style="text-align:center">
-    <span class="eyebrow" style="color:var(--red)">Applications open</span>
+    <span class="eyebrow">Applications open</span>
     <h2 class="mega" style="color:#fff;margin-block:1.1rem 1.25rem">Bring something<br>you already make.</h2>
     <p style="color:rgba(255,255,255,.7);max-width:46ch;margin-inline:auto;font-size:var(--fs-sm)">Terms start at the beginning of every week. Apply by Thursday and you could be selling on Monday.</p>
     <form style="display:flex;gap:2px;justify-content:center;flex-wrap:wrap;margin-top:2rem;max-width:480px;margin-inline:auto" data-demo-form="Application received">
       <input type="email" required placeholder="Your university email" aria-label="University email"
              style="flex:1;min-width:220px;border:1px solid rgba(255,255,255,.3);background:transparent;color:#fff;padding:.9em 1.1em;font-size:var(--fs-sm);outline:none">
-      <button class="btn btn--red" type="submit">Apply</button>
+      <button class="btn btn--accent" type="submit">Apply</button>
     </form>
   </div>
 </section>

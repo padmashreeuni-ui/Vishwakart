@@ -40,8 +40,10 @@
   --ink-50: #7b7670;
   --ink-30: #a8a39c;
   --paper: #ffffff;
-  --red: #e8380d;
-  --red-dark: #c42d08;
+  /* MIT ADT University purple, sampled from the institutional mark */
+  --accent: #532d7e;
+  --accent-deep: #3e2160;
+  --gold: #c0a464;
 
   --rule: #dedad4;
   --stone: #f2f0ed;
@@ -70,7 +72,7 @@
   --gutter: clamp(1rem, 2.6vw, 2.25rem);
   --max: 1680px;
   --sp: clamp(3rem, 6.5vw, 6.5rem);
-  --header-h: 60px;
+  --header-h: 80px;
   --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
 }
 
@@ -101,7 +103,7 @@ button { background: none; border: 0; cursor: pointer; padding: 0; }
 a { color: inherit; text-decoration: none; }
 ul, ol { list-style: none; padding: 0; }
 
-:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
 .sr-only {
   position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
@@ -129,7 +131,7 @@ ul, ol { list-style: none; padding: 0; }
 h2 { font-size: var(--fs-h2); }
 h3 { font-size: 1.1rem; line-height: 1.15; letter-spacing: -0.012em; }
 
-em, .italic { font-style: italic; font-variation-settings: "opsz" 120, "WONK" 1; }
+em { font-style: italic; font-variation-settings: "opsz" 120, "WONK" 1; }
 
 .label, .eyebrow {
   font-family: var(--sans);
@@ -140,7 +142,6 @@ em, .italic { font-style: italic; font-variation-settings: "opsz" 120, "WONK" 1;
   line-height: 1.3;
 }
 .label--muted, .eyebrow { color: var(--ink-50); }
-.label--red { color: var(--red); }
 
 .statement {
   font-size: var(--fs-statement);
@@ -151,7 +152,6 @@ em, .italic { font-style: italic; font-variation-settings: "opsz" 120, "WONK" 1;
 .lede { font-size: 1rem; line-height: 1.55; color: var(--ink-70); max-width: 52ch; }
 .muted { color: var(--ink-50); }
 .small { font-size: var(--fs-sm); }
-.tnum { font-variant-numeric: tabular-nums; }
 
 /* ---------- 4. Layout ---------- */
 .wrap { width: 100%; max-width: var(--max); margin-inline: auto; padding-inline: var(--gutter); }
@@ -160,8 +160,6 @@ em, .italic { font-style: italic; font-variation-settings: "opsz" 120, "WONK" 1;
 .section--tight { padding-block: clamp(2rem, 4vw, 3.5rem); }
 .section--stone { background: var(--stone); }
 .section--ink { background: var(--ink); color: #fff; }
-.rule { height: 1px; background: var(--rule); border: 0; }
-.rule--ink { background: var(--ink); }
 
 /* label row that heads a block: hairline above, caps either side */
 .block-head {
@@ -172,7 +170,6 @@ em, .italic { font-style: italic; font-variation-settings: "opsz" 120, "WONK" 1;
   margin-bottom: 1.25rem;
 }
 .block-head__left { display: flex; align-items: baseline; gap: 1.25rem; flex-wrap: wrap; }
-.block-title { margin-bottom: 1.75rem; }
 
 /* ---------- 5. Buttons ---------- */
 .btn {
@@ -189,9 +186,9 @@ em, .italic { font-style: italic; font-variation-settings: "opsz" 120, "WONK" 1;
 }
 .btn:hover { background: var(--ink); color: var(--paper); }
 .btn--solid { background: var(--ink); color: var(--paper); }
-.btn--solid:hover { background: var(--red); border-color: var(--red); }
-.btn--red { background: var(--red); border-color: var(--red); color: #fff; }
-.btn--red:hover { background: var(--ink); border-color: var(--ink); }
+.btn--solid:hover { background: var(--accent); border-color: var(--accent); }
+.btn--accent { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn--accent:hover { background: var(--ink); border-color: var(--ink); }
 .btn--invert { border-color: #fff; color: #fff; background: none; }
 .btn--invert:hover { background: #fff; color: var(--ink); }
 .btn--lg { padding: 1.15em 2.2em; }
@@ -203,7 +200,7 @@ em, .italic { font-style: italic; font-variation-settings: "opsz" 120, "WONK" 1;
   display: inline-flex; align-items: center; gap: 0.6em;
   transition: color 0.2s var(--ease);
 }
-.arrow-link:hover { color: var(--red); }
+.arrow-link:hover { color: var(--accent); }
 .arrow-link span { transition: transform 0.25s var(--ease); display: inline-block; }
 .arrow-link:hover span { transform: translateX(4px); }
 
@@ -245,7 +242,7 @@ em, .italic { font-style: italic; font-variation-settings: "opsz" 120, "WONK" 1;
   text-transform: uppercase; letter-spacing: 0.12em;
   background: var(--ink); color: #fff;
 }
-.tag--red { background: var(--red); }
+.tag--accent { background: var(--accent); }
 .tag--paper { background: var(--paper); color: var(--ink); }
 
 /* ---------- 6. Utility bar ---------- */
@@ -259,7 +256,7 @@ em, .italic { font-style: italic; font-variation-settings: "opsz" 120, "WONK" 1;
   gap: 1.5rem; min-height: 32px;
 }
 .utility ul { display: flex; gap: 1.6rem; }
-.utility a:hover { color: var(--red); }
+.utility a:hover { color: var(--accent); }
 
 /* ---------- 7. Header ---------- */
 .header {
@@ -274,23 +271,9 @@ em, .italic { font-style: italic; font-variation-settings: "opsz" 120, "WONK" 1;
   backdrop-filter: saturate(180%) blur(18px);
 }
 .header__inner {
-  display: flex; align-items: center; gap: clamp(1rem, 3vw, 3rem);
+  display: flex; align-items: center; gap: clamp(1.25rem, 3vw, 2.75rem);
   min-height: var(--header-h);
 }
-
-.wordmark {
-  font-family: var(--sans);
-  font-weight: 700;
-  font-size: 0.9375rem;
-  letter-spacing: 0.02em;
-  text-transform: uppercase;
-  display: inline-flex; align-items: flex-start; gap: 3px;
-  flex-shrink: 0;
-  line-height: 1;
-}
-.wordmark i { width: 4px; height: 4px; background: var(--red); display: block; margin-top: 1px; }
-.wordmark--lg { font-size: clamp(1.4rem, 3.4vw, 2.6rem); }
-.wordmark--lg i { width: 8px; height: 8px; }
 
 .nav { display: flex; gap: clamp(0.9rem, 1.9vw, 1.9rem); }
 .nav a {
@@ -309,8 +292,46 @@ em, .italic { font-style: italic; font-variation-settings: "opsz" 120, "WONK" 1;
   display: inline-flex; align-items: center; gap: 0.4em;
   transition: color 0.2s var(--ease);
 }
-.tool:hover { color: var(--red); }
+.tool:hover { color: var(--accent); }
+.tool svg { opacity: 0.8; }
+.tool:hover svg { opacity: 1; }
+.tool__n {
+  display: inline-grid; place-items: center;
+  min-width: 19px; height: 19px; padding: 0 5px;
+  font-size: 10px; font-weight: 700; letter-spacing: 0.02em;
+  font-variant-numeric: tabular-nums;
+  background: var(--stone); color: var(--ink-50);
+  transition: background 0.25s var(--ease), color 0.25s var(--ease);
+}
+/* filled only while the bag or saved list actually holds something */
+.tool.is-filled { color: var(--accent); }
+.tool.is-filled .tool__n { background: var(--accent); color: #fff; }
+.tool.is-filled svg { opacity: 1; }
+.tool__n.is-bumped { animation: bump 0.45s var(--ease); }
+@keyframes bump {
+  0% { transform: scale(1); }
+  35% { transform: scale(1.4); }
+  100% { transform: scale(1); }
+}
 .burger { display: none; }
+
+/* logo lockup — VishwaKart, then the two supporting marks */
+.lockup { display: flex; align-items: center; gap: 0.85rem; flex-shrink: 0; }
+.lockup img { object-fit: contain; }
+.lockup__mark { width: 50px; height: 50px; }
+.lockup__rule { width: 1px; height: 34px; background: var(--rule); flex-shrink: 0; }
+.lockup__partners { display: flex; align-items: center; gap: 0.85rem; }
+.lockup__partners img { opacity: 0.92; transition: opacity 0.2s var(--ease); }
+.lockup:hover .lockup__partners img { opacity: 1; }
+.lockup__crpf { width: 40px; height: 40px; }
+.lockup__mit { height: 34px; width: auto; }
+
+/* footer runs the same lockup larger, with the relationship spelled out */
+.footer__lockup { display: flex; align-items: center; gap: 1rem; margin-top: 1.5rem; }
+.footer__lockup .lockup__mark { width: 52px; height: 52px; }
+.footer__lockup .lockup__crpf { width: 40px; height: 40px; }
+.footer__lockup .lockup__mit { height: 32px; }
+.footer__lockup .lockup__rule { height: 34px; }
 
 /* institute switcher */
 .inst { position: relative; }
@@ -368,7 +389,7 @@ em, .italic { font-style: italic; font-variation-settings: "opsz" 120, "WONK" 1;
   text-transform: uppercase; letter-spacing: 0.135em; color: var(--ink-50);
 }
 .live-dot {
-  width: 6px; height: 6px; background: var(--red); flex-shrink: 0;
+  width: 6px; height: 6px; background: var(--accent); flex-shrink: 0;
   animation: blink 2.6s ease-in-out infinite;
 }
 @keyframes blink { 50% { opacity: 0.25; } }
@@ -393,7 +414,7 @@ em, .italic { font-style: italic; font-variation-settings: "opsz" 120, "WONK" 1;
 .maker__media img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s var(--ease); }
 .maker:hover .maker__media img { transform: scale(1.04); }
 .maker__place {
-  position: absolute; top: 0; right: 0;
+  position: absolute; top: 0; right: 0; z-index: 2;
   background: var(--paper); color: var(--ink);
   padding: 0.4em 0.6em;
   font-size: var(--fs-label); font-weight: 600;
@@ -401,7 +422,7 @@ em, .italic { font-style: italic; font-variation-settings: "opsz" 120, "WONK" 1;
 }
 .maker__foot { padding: 0.5rem 0.75rem 0; }
 .maker__name { display: block; font-size: var(--fs-sm); font-weight: 500; letter-spacing: -0.01em; }
-.maker:hover .maker__name { color: var(--red); }
+.maker:hover .maker__name { color: var(--accent); }
 .maker__role {
   display: block; margin-top: 1px;
   font-size: var(--fs-label); font-weight: 500;
@@ -409,7 +430,6 @@ em, .italic { font-style: italic; font-variation-settings: "opsz" 120, "WONK" 1;
 }
 
 /* ---------- 10. Statement ---------- */
-.statement-block { text-align: center; max-width: 24ch; margin-inline: auto; }
 .statement-wide { text-align: center; max-width: 42ch; margin-inline: auto; }
 
 /* ---------- 11. Institute grid ---------- */
@@ -435,7 +455,7 @@ em, .italic { font-style: italic; font-variation-settings: "opsz" 120, "WONK" 1;
   color: var(--ink-50); font-variant-numeric: tabular-nums; white-space: nowrap;
 }
 .institute__meta { font-size: var(--fs-label); text-transform: uppercase; letter-spacing: 0.11em; color: var(--ink-50); }
-.institute__meta b { color: var(--red); font-weight: 600; }
+.institute__meta b { color: var(--accent); font-weight: 600; }
 
 /* ---------- 12. Category tile ---------- */
 .cat { display: block; }
@@ -444,7 +464,7 @@ em, .italic { font-style: italic; font-variation-settings: "opsz" 120, "WONK" 1;
 .cat:hover .cat__media img { transform: scale(1.05); }
 .cat__foot { padding: 0.5rem 0.7rem 0; }
 .cat__name { display: block; font-size: var(--fs-sm); font-weight: 500; }
-.cat:hover .cat__name { color: var(--red); }
+.cat:hover .cat__name { color: var(--accent); }
 .cat__n {
   display: block; margin-top: 1px;
   font-size: var(--fs-label); letter-spacing: 0.11em; color: var(--ink-50);
@@ -455,27 +475,32 @@ em, .italic { font-style: italic; font-variation-settings: "opsz" 120, "WONK" 1;
 /* ---------- 13. Product grid ---------- */
 .grid-products { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 2.4rem 0.9rem; }
 @media (min-width: 1100px) { .grid-products { grid-template-columns: repeat(4, 1fr); } }
-@media (min-width: 1500px) { .grid-products--5 { grid-template-columns: repeat(5, 1fr); } }
 
 .card { position: relative; display: flex; flex-direction: column; }
 .card__media { position: relative; aspect-ratio: 4 / 5; overflow: hidden; background: var(--bone); }
 .card__media img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.55s var(--ease); }
 .card:hover .card__media img { transform: scale(1.04); }
 
-.card__flags { position: absolute; top: 0; left: 0; display: flex; }
-.card__fav {
-  position: absolute; top: 0; right: 0;
-  width: 36px; height: 36px; display: grid; place-items: center;
-  background: var(--paper); color: var(--ink);
-  opacity: 0; transition: opacity 0.22s var(--ease), color 0.2s;
+.card__flags { position: absolute; top: 0; left: 0; z-index: 2; display: flex; }
+/* save control — visible at rest so it can be found without hovering */
+.card__save {
+  position: absolute; top: 0; right: 0; z-index: 2;
+  width: 38px; height: 38px;
+  display: grid; place-items: center;
+  background: #fff;
+  color: var(--ink);
+  /* hairlines on the two inner edges, so it reads against pale photographs */
+  border-left: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+  transition: background 0.2s var(--ease), color 0.2s var(--ease), border-color 0.2s;
 }
-.card:hover .card__fav, .card__fav:focus-visible { opacity: 1; }
-.card__fav[aria-pressed="true"] { opacity: 1; color: var(--red); }
-.card__fav[aria-pressed="true"] svg { fill: currentColor; }
+.card__save:hover { background: #fff; color: var(--accent); }
+.card__save[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+.card__save[aria-pressed="true"] svg { fill: currentColor; stroke: none; }
 
 /* hover action — label only, the price already sits below */
 .card__quick {
-  position: absolute; left: 0; right: 0; bottom: 0;
+  position: absolute; left: 0; right: 0; bottom: 0; z-index: 2;
   padding: 0.95em 1em;
   background: var(--ink); color: #fff;
   font-size: var(--fs-label); font-weight: 600;
@@ -485,12 +510,14 @@ em, .italic { font-style: italic; font-variation-settings: "opsz" 120, "WONK" 1;
   transition: transform 0.3s var(--ease), background 0.2s var(--ease);
 }
 .card:hover .card__quick, .card__quick:focus-visible { transform: none; }
-.card__quick:hover { background: var(--red); }
+.card__quick:hover { background: var(--accent); }
+.card__quick.is-done { background: var(--accent); transform: none; }
+.buy .btn.is-done { background: var(--accent); border-color: var(--accent); color: #fff; }
 
 .card__body { padding-top: 0.6rem; display: flex; flex-direction: column; gap: 0.1rem; }
 .card__maker { font-size: var(--fs-label); font-weight: 600; text-transform: uppercase; letter-spacing: 0.12em; color: var(--ink-50); }
 .card__name { font-size: var(--fs-sm); font-weight: 500; letter-spacing: -0.01em; }
-.card:hover .card__name { color: var(--red); }
+.card:hover .card__name { color: var(--accent); }
 .card__row { display: flex; align-items: baseline; justify-content: space-between; gap: 0.75rem; margin-top: 0.15rem; }
 .card__price { font-size: var(--fs-sm); font-weight: 600; font-variant-numeric: tabular-nums; }
 .card__note { font-size: var(--fs-label); text-transform: uppercase; letter-spacing: 0.1em; color: var(--ink-50); }
@@ -511,7 +538,7 @@ em, .italic { font-style: italic; font-variation-settings: "opsz" 120, "WONK" 1;
   content: ""; position: absolute; inset: 0; z-index: -1;
   background: linear-gradient(to top, rgba(10, 10, 10, 0.88) 0%, rgba(10, 10, 10, 0.45) 45%, rgba(10, 10, 10, 0.15) 100%);
 }
-.panel--flat { background: var(--red); }
+.panel--flat { background: var(--accent); }
 .panel--flat::after { display: none; }
 .panel--ink { background: var(--ink); }
 .panel--ink::after { display: none; }
@@ -529,7 +556,7 @@ em, .italic { font-style: italic; font-variation-settings: "opsz" 120, "WONK" 1;
 }
 .souvenir__intro h2 { color: #fff; }
 .souvenir__intro p { font-size: var(--fs-sm); color: rgba(255, 255, 255, 0.7); max-width: 32ch; }
-.souvenir__intro .eyebrow { color: var(--red); }
+
 .souvenir__items { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.9rem; align-content: start; }
 
 /* ---------- 16. Terms / seller band ---------- */
@@ -544,7 +571,7 @@ em, .italic { font-style: italic; font-variation-settings: "opsz" 120, "WONK" 1;
 }
 .term:hover { padding-left: 0.6rem; }
 .term[aria-pressed="true"] { padding-left: 0.6rem; }
-.term[aria-pressed="true"] .term__name { color: var(--red); }
+
 .term__name { font-family: var(--serif); font-size: 1.45rem; font-variation-settings: "opsz" 90, "WONK" 1; line-height: 1; }
 .term__desc { display: block; font-size: var(--fs-label); text-transform: uppercase; letter-spacing: 0.12em; color: rgba(255, 255, 255, 0.5); margin-top: 0.45rem; }
 .term__price { font-size: var(--fs-sm); font-weight: 600; white-space: nowrap; font-variant-numeric: tabular-nums; }
@@ -560,13 +587,13 @@ em, .italic { font-style: italic; font-variation-settings: "opsz" 120, "WONK" 1;
 .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--rule); border: 1px solid var(--rule); }
 .step { background: var(--paper); padding: clamp(1.25rem, 2vw, 1.9rem); transition: background 0.25s var(--ease); }
 .step:hover { background: var(--stone); }
-.step__n { font-size: var(--fs-label); font-weight: 600; letter-spacing: 0.13em; color: var(--red); margin-bottom: 1.5rem; }
+.step__n { font-size: var(--fs-label); font-weight: 600; letter-spacing: 0.13em; color: var(--accent); margin-bottom: 1.5rem; }
 .step h3 { margin-bottom: 0.45rem; }
 .step p { font-size: var(--fs-sm); color: var(--ink-70); }
 
 .feature-list { display: grid; gap: 0; border-top: 1px solid var(--rule); }
 .feature { display: grid; grid-template-columns: 2.5rem 1fr; gap: 1rem; padding: 1.25rem 0; border-bottom: 1px solid var(--rule); }
-.feature__n { font-size: var(--fs-label); font-weight: 600; letter-spacing: 0.13em; color: var(--red); padding-top: 3px; }
+.feature__n { font-size: var(--fs-label); font-weight: 600; letter-spacing: 0.13em; color: var(--accent); padding-top: 3px; }
 .feature p { font-size: var(--fs-sm); color: var(--ink-70); margin-top: 0.35rem; }
 
 /* ---------- 19. Marquee ---------- */
@@ -580,7 +607,7 @@ em, .italic { font-style: italic; font-variation-settings: "opsz" 120, "WONK" 1;
   font-size: var(--fs-label); font-weight: 600;
   text-transform: uppercase; letter-spacing: 0.14em;
 }
-.marquee span::after { content: ""; width: 5px; height: 5px; background: var(--red); }
+.marquee span::after { content: ""; width: 5px; height: 5px; background: var(--accent); }
 @keyframes slide { to { transform: translateX(-100%); } }
 .marquee:hover .marquee__track { animation-play-state: paused; }
 
@@ -604,7 +631,7 @@ em, .italic { font-style: italic; font-variation-settings: "opsz" 120, "WONK" 1;
   content: ""; position: absolute; left: 4px; top: 1px; width: 4px; height: 8px;
   border: solid #fff; border-width: 0 1.5px 1.5px 0; transform: rotate(45deg);
 }
-.check:hover { color: var(--red); }
+.check:hover { color: var(--accent); }
 .check .n { margin-left: auto; font-size: var(--fs-label); color: var(--ink-30); font-variant-numeric: tabular-nums; }
 
 .toolbar {
@@ -637,7 +664,7 @@ em, .italic { font-style: italic; font-variation-settings: "opsz" 120, "WONK" 1;
   transition: padding-left 0.22s var(--ease);
 }
 .maker-row:hover { padding-left: 0.5rem; }
-.maker-row:hover .maker-row__name { color: var(--red); }
+.maker-row:hover .maker-row__name { color: var(--accent); }
 .maker-row__av { width: 56px; aspect-ratio: 1; object-fit: cover; background: var(--bone); }
 .maker-row__name { display: block; font-size: var(--fs-sm); font-weight: 500; }
 .maker-row__meta { display: block; font-size: var(--fs-label); text-transform: uppercase; letter-spacing: 0.11em; color: var(--ink-50); margin-top: 2px; }
@@ -654,7 +681,7 @@ em, .italic { font-style: italic; font-variation-settings: "opsz" 120, "WONK" 1;
 .gallery { position: relative; aspect-ratio: 4 / 5; overflow: hidden; background: var(--bone); }
 .gallery img { width: 100%; height: 100%; object-fit: cover; animation: fade 0.3s var(--ease); }
 @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
-.gallery__tag { position: absolute; top: 0; left: 0; }
+.gallery__tag { position: absolute; top: 0; left: 0; z-index: 2; }
 
 .pdp__info { position: sticky; top: calc(var(--header-h) + 20px); }
 .pdp__title { font-size: clamp(1.7rem, 3vw, 2.6rem); }
@@ -684,7 +711,7 @@ em, .italic { font-style: italic; font-variation-settings: "opsz" 120, "WONK" 1;
 .buy .btn { flex: 1; min-width: 180px; }
 
 .pickup { display: flex; gap: 0.7rem; align-items: flex-start; margin-top: 1rem; padding: 0.85rem; background: var(--stone); font-size: var(--fs-sm); }
-.pickup svg { flex-shrink: 0; margin-top: 2px; color: var(--red); }
+.pickup svg { flex-shrink: 0; margin-top: 2px; color: var(--accent); }
 
 .accordion { margin-top: 2rem; border-top: 1px solid var(--ink); }
 .acc__head {
@@ -693,7 +720,7 @@ em, .italic { font-style: italic; font-variation-settings: "opsz" 120, "WONK" 1;
   font-size: var(--fs-label); font-weight: 600; text-transform: uppercase; letter-spacing: 0.135em;
   text-align: left; transition: color 0.2s var(--ease);
 }
-.acc__head:hover { color: var(--red); }
+.acc__head:hover { color: var(--accent); }
 .acc__head .pm { position: relative; width: 11px; height: 11px; flex-shrink: 0; }
 .acc__head .pm::before, .acc__head .pm::after { content: ""; position: absolute; background: currentColor; transition: transform 0.28s var(--ease); }
 .acc__head .pm::before { left: 0; top: 5px; width: 11px; height: 1px; }
@@ -706,7 +733,7 @@ em, .italic { font-style: italic; font-variation-settings: "opsz" 120, "WONK" 1;
 .acc__panel p + p { padding-top: 0; }
 .acc__panel li { position: relative; padding-left: 1rem; }
 .acc__panel li + li { margin-top: 0.35rem; }
-.acc__panel li::before { content: ""; position: absolute; left: 0; top: 0.6em; width: 4px; height: 4px; background: var(--red); }
+.acc__panel li::before { content: ""; position: absolute; left: 0; top: 0.6em; width: 4px; height: 4px; background: var(--accent); }
 .spec { display: grid; grid-template-columns: auto 1fr; gap: 0.45rem 1.5rem; }
 .spec dt { color: var(--ink-30); font-size: var(--fs-label); text-transform: uppercase; letter-spacing: 0.1em; padding-top: 2px; }
 
@@ -718,14 +745,14 @@ em, .italic { font-style: italic; font-variation-settings: "opsz" 120, "WONK" 1;
 .plan--featured:hover { background: var(--ink); }
 .plan__tag { position: absolute; top: 0; right: 0; }
 .plan__name { font-size: var(--fs-label); font-weight: 600; text-transform: uppercase; letter-spacing: 0.135em; color: var(--ink-30); }
-.plan--featured .plan__name { color: var(--red); }
+
 .plan__price { font-family: var(--serif); font-size: clamp(2rem, 3vw, 2.8rem); letter-spacing: -0.03em; margin-top: 0.85rem; line-height: 1; font-variation-settings: "opsz" 120, "WONK" 1; }
 .plan__price sub { font-family: var(--sans); font-size: 0.26em; letter-spacing: 0.1em; text-transform: uppercase; vertical-align: 0.5em; color: var(--ink-30); }
 .plan__for { font-size: var(--fs-label); text-transform: uppercase; letter-spacing: 0.11em; color: var(--ink-50); margin-top: 0.6rem; }
 .plan--featured .plan__for { color: rgba(255, 255, 255, 0.55); }
 .plan ul { margin-top: 1.4rem; display: grid; gap: 0.55rem; }
 .plan li { display: grid; grid-template-columns: 14px 1fr; gap: 0.6rem; font-size: var(--fs-sm); align-items: start; }
-.plan li svg { margin-top: 5px; color: var(--red); }
+.plan li svg { margin-top: 5px; color: var(--accent); }
 .plan .btn { margin-top: auto; }
 .plan__cta { margin-top: 1.75rem; }
 .plan--featured .btn { border-color: #fff; color: #fff; }
@@ -737,34 +764,46 @@ em, .italic { font-style: italic; font-variation-settings: "opsz" 120, "WONK" 1;
 .footer h4 { font-family: var(--sans); font-size: var(--fs-label); font-weight: 600; text-transform: uppercase; letter-spacing: 0.135em; color: var(--ink-30); margin-bottom: 1rem; }
 .footer li + li { margin-top: 0.5rem; }
 .footer li a { font-size: var(--fs-sm); transition: color 0.18s var(--ease); }
-.footer li a:hover { color: var(--red); }
+.footer li a:hover { color: var(--accent); }
 .newsletter { display: flex; margin-top: 1.1rem; max-width: 330px; }
 .newsletter input { flex: 1; border: 1px solid var(--ink); border-right: 0; padding: 0.75em 0.9em; font-size: var(--fs-sm); outline: none; min-width: 0; }
-.newsletter input:focus { border-color: var(--red); }
+.newsletter input:focus { border-color: var(--accent); }
 .footer__big { border-top: 1px solid var(--rule); padding-block: clamp(1.5rem, 3vw, 2.5rem); }
-.footer__big .wordmark {
-  font-size: clamp(2.4rem, 12.5vw, 13rem);
-  letter-spacing: -0.035em;
-  width: 100%; justify-content: space-between;
-  color: var(--ink); opacity: 0.1;
+.footer__ghost {
+  display: flex; justify-content: space-between; width: 100%;
+  font-family: var(--sans); font-weight: 700; text-transform: uppercase;
+  font-size: clamp(1.5rem, 10.2vw, 10.6rem);
+  letter-spacing: 0; line-height: 1;
+  color: var(--ink); opacity: 0.09;
 }
-.footer__big .wordmark i { display: none; }
 .footer__legal {
   border-top: 1px solid var(--rule); padding-block: 1.25rem;
-  display: flex; justify-content: space-between; gap: 1.5rem; flex-wrap: wrap;
+  display: flex; align-items: baseline; justify-content: space-between; gap: 1.5rem; flex-wrap: wrap;
   font-size: var(--fs-label); text-transform: uppercase; letter-spacing: 0.11em; color: var(--ink-50);
 }
 .footer__legal ul { display: flex; gap: 1.25rem; flex-wrap: wrap; }
-.footer__legal a:hover { color: var(--red); }
+.footer__legal a:hover { color: var(--accent); }
 
-.univ { display: flex; align-items: center; gap: 0.75rem; margin-top: 1.5rem; padding: 0.7rem; border: 1px dashed var(--ink-30); max-width: 330px; }
-.univ__slot {
-  width: 38px; height: 38px; flex-shrink: 0; background: var(--stone);
-  display: grid; place-items: center;
-  font-size: 7px; font-weight: 700; letter-spacing: 0.06em; color: var(--ink-30);
+/* ---------- 24b. Accent on dark surfaces ---------- */
+/* The purple has too little separation from the ink, so the gold from the
+   same institutional marks takes the accent role wherever the ground is dark. */
+.section--ink .eyebrow,
+.panel--ink .eyebrow,
+.souvenir__intro .eyebrow,
+.plan--featured .plan__name,
+.term[aria-pressed="true"] .term__name { color: var(--gold); }
+
+/* a filled purple button has too little edge against black, so it goes gold */
+.section--ink .btn--accent,
+.panel--ink .btn--accent,
+.souvenir__intro .btn--accent {
+  background: var(--gold); border-color: var(--gold); color: var(--ink);
 }
-.univ p { font-size: var(--fs-label); text-transform: uppercase; letter-spacing: 0.1em; line-height: 1.45; color: var(--ink-50); }
-.univ b { color: var(--ink); font-weight: 600; }
+.section--ink .btn--accent:hover,
+.panel--ink .btn--accent:hover,
+.souvenir__intro .btn--accent:hover {
+  background: #fff; border-color: #fff; color: var(--ink);
+}
 
 /* ---------- 25. Toast ---------- */
 .toast {
@@ -776,7 +815,7 @@ em, .italic { font-style: italic; font-variation-settings: "opsz" 120, "WONK" 1;
   transition: transform 0.35s var(--ease);
 }
 .toast.is-visible { transform: translate(-50%, 0); }
-.toast i { width: 5px; height: 5px; background: var(--red); display: block; }
+.toast svg { flex-shrink: 0; }
 
 /* ---------- 26. Reveal ---------- */
 .reveal { opacity: 0; transform: translateY(14px); transition: opacity 0.65s var(--ease), transform 0.65s var(--ease); }
@@ -806,6 +845,8 @@ em, .italic { font-style: italic; font-variation-settings: "opsz" 120, "WONK" 1;
   :root { --header-h: 54px; }
   .nav { display: none; }
   .burger { display: inline-flex; }
+  .lockup__rule, .lockup__partners { display: none; }
+  .lockup__mark { width: 42px; height: 42px; }
   .footer__top { grid-template-columns: 1fr 1fr; }
   .utility__inner ul li:not(:first-child) { display: none; }
   .utility__inner ul li { white-space: nowrap; }
@@ -825,7 +866,7 @@ em, .italic { font-style: italic; font-variation-settings: "opsz" 120, "WONK" 1;
   .header__tools { gap: 0.7rem; }
   .tool--hide { display: none; }
   .rail-nav { display: none; }
-  .footer__big .wordmark { letter-spacing: -0.02em; }
+
 }
 
 /* ---------- 28. Motion ---------- */
@@ -840,5 +881,5 @@ em, .italic { font-style: italic; font-variation-settings: "opsz" 120, "WONK" 1;
 
 /* ---------- 29. Print ---------- */
 @media print {
-  .utility, .header, .footer, .card__quick, .card__fav, .toast, .marquee { display: none !important; }
+  .utility, .header, .footer, .card__quick, .card__save, .toast, .marquee { display: none !important; }
 }
